@@ -6,9 +6,12 @@
 <title>Sistema de Español R. Elizondo | Spanish, English and Math Tutoring in McAllen, TX</title>
 <meta name="description" content="Spanish, English and math tutoring in McAllen, Texas and online. AP Spanish, SAT Math and TSI prep. Small groups and private lessons. Más de 30 años de experiencia.">
 <link rel="icon" href="img/logo.png">
+<script>document.documentElement.classList.add("js")</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/notebook.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.32/dist/lenis.css">
 <style>
   :root{
     --red:#e03a3e; --orange:#f08a2c; --yellow:#f6b820; --green:#7cbf3f;
@@ -17,7 +20,6 @@
   }
   *{box-sizing:border-box}
   [hidden]{display:none !important}
-  html{scroll-behavior:smooth}
   body{margin:0;font-family:Nunito,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
   h1,h2,h3{font-family:Fredoka,Nunito,system-ui,sans-serif;font-weight:600;line-height:1.2;margin:0 0 .5em}
   h1{font-size:clamp(2rem,6vw,3.2rem)}
@@ -29,38 +31,10 @@
   .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
   .stripe{height:6px;background:linear-gradient(90deg,var(--red) 0 14.28%,var(--orange) 0 28.57%,var(--yellow) 0 42.85%,var(--green) 0 57.14%,var(--blue) 0 71.42%,var(--pink) 0 85.71%,var(--purple) 0)}
 
-  /* language switch: show only the chosen language */
-  html[lang="en"] [data-lang="es"]{display:none !important}
-  html[lang="es"] [data-lang="en"]{display:none !important}
-
-  header{position:sticky;top:0;z-index:10;background:rgba(255,250,242,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
-  .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px;max-width:1040px;margin:0 auto}
-  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:Fredoka,sans-serif;font-weight:600;font-size:1.05rem}
-  .brand img{width:44px;height:44px;flex:0 0 auto}
-  .brand span{line-height:1.15}
-  .eyebrow{display:inline-block;margin:0 0 12px;padding:4px 12px;border-radius:999px;background:#efe6fb;color:var(--purple);font-weight:700;font-size:.95rem}
-  nav{display:flex;align-items:center;gap:6px}
-  nav a.link{display:none;text-decoration:none;color:var(--ink);padding:8px 10px;border-radius:8px;font-weight:600}
-  nav a.link:hover{background:#f3e9d9}
-  .lang{display:flex;border:2px solid var(--purple);border-radius:999px;overflow:hidden}
-  .lang button{border:0;background:transparent;color:var(--purple);font:700 .9rem Nunito,sans-serif;padding:6px 12px;cursor:pointer}
-  .lang button[aria-pressed="true"]{background:var(--purple);color:#fff}
   .btn{display:inline-block;border:0;border-radius:999px;padding:12px 22px;font:700 1rem Nunito,sans-serif;text-decoration:none;cursor:pointer;background:var(--purple);color:#fff}
   .btn:hover{filter:brightness(1.1)}
   .btn.alt{background:#fff;color:var(--purple);border:2px solid var(--purple)}
   .btn.small{padding:8px 16px;font-size:.95rem}
-  @media(min-width:820px){nav a.link{display:inline-block}}
-
-  .hero{padding:36px 0 28px}
-  .hero .wrap{display:grid;gap:28px;align-items:center}
-  .hero .logo{width:min(260px,64vw);margin:0 auto}
-  .hero p.lead{font-size:1.15rem;color:var(--soft)}
-  .cta{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 6px}
-  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding:0;list-style:none}
-  .chips li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:700;font-size:.95rem}
-  .chips li:nth-child(1){border-color:var(--red)} .chips li:nth-child(2){border-color:var(--orange)}
-  .chips li:nth-child(3){border-color:var(--green)} .chips li:nth-child(4){border-color:var(--blue)}
-  @media(min-width:820px){.hero .wrap{grid-template-columns:1.3fr .8fr}.hero .logo{width:300px}}
 
   section{padding:44px 0}
   section.tint{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -130,6 +104,7 @@
   .skip{position:absolute;left:-999px}
   .skip:focus{left:10px;top:10px;background:#fff;padding:8px;z-index:20}
 </style>
+<link rel="stylesheet" href="css/site.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -147,49 +122,86 @@
 </script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<div class="stripe"></div>
-<header>
-  <div class="bar">
-    <a class="brand" href="#top"><img src="img/logo.png" alt="Sistema de Español logo"><span>Sistema de Español R.&nbsp;Elizondo</span></a>
-    <nav aria-label="Main">
-      <a class="link" href="#classes"><span data-lang="en">Classes</span><span data-lang="es">Clases</span></a>
-      <a class="link" href="#prices"><span data-lang="en">Prices</span><span data-lang="es">Precios</span></a>
-      <a class="link" href="#about"><span data-lang="en">About</span><span data-lang="es">Sobre mí</span></a>
-      <a class="link" href="#request"><span data-lang="en">Contact</span><span data-lang="es">Contacto</span></a>
-      <div class="lang" role="group" aria-label="Language">
-        <button type="button" id="btn-en" aria-pressed="true">EN</button>
-        <button type="button" id="btn-es" aria-pressed="false">ES</button>
-      </div>
-    </nav>
+<a class="skip" href="#main"><span data-lang="en">Skip to content</span><span data-lang="es">Ir al contenido</span></a>
+
+<header class="topbar">
+  <a class="seal" href="#top"><img src="img/logo.png" alt="Sistema de Español, R. Elizondo" width="62" height="62"></a>
+  <div class="langs" role="group" aria-label="Language / Idioma">
+    <button type="button" id="btn-en" data-setlang="en" aria-pressed="true">EN</button>
+    <button type="button" id="btn-es" data-setlang="es" aria-pressed="false">ES</button>
   </div>
 </header>
 
+<div class="dock">
+  <a class="book" href="#request"><span data-lang="en">Schedule a class</span><span data-lang="es">Pedir una clase</span></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="bars" aria-hidden="true"></span><span class="visually-hidden"><span data-lang="en">Menu</span><span data-lang="es">Menú</span></span></button>
+</div>
+
+<nav class="menu" id="menu" aria-label="Main">
+  <ol>
+    <li><a href="#classes"><span data-lang="en">Classes</span><span data-lang="es">Clases</span></a></li>
+    <li><a href="#prices"><span data-lang="en">Prices</span><span data-lang="es">Precios</span></a></li>
+    <li><a href="#about"><span data-lang="en">About Rosa</span><span data-lang="es">Sobre Rosa</span></a></li>
+    <li><a href="#gallery"><span data-lang="en">In our classes</span><span data-lang="es">En nuestras clases</span></a></li>
+    <li><a href="#reviews"><span data-lang="en">Reviews</span><span data-lang="es">Reseñas</span></a></li>
+    <li><a href="#request"><span data-lang="en">Contact</span><span data-lang="es">Contacto</span></a></li>
+  </ol>
+  <div class="menu-side">
+    <div class="langs" role="group" aria-label="Language / Idioma">
+      <button type="button" data-setlang="en" aria-pressed="true">English</button>
+      <button type="button" data-setlang="es" aria-pressed="false">Español</button>
+    </div>
+    <a href="tel:+19567398492">(956) 739-8492</a>
+    <a href="mailto:Sistemaespanol@gmail.com">Sistemaespanol@gmail.com</a>
+    <div class="menu-social">
+      <a href="https://www.instagram.com/sistemaespanolr.elizondo/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@sistemadeespanol" target="_blank" rel="noopener">TikTok</a>
+    </div>
+  </div>
+</nav>
+
 <main id="main">
 <section class="hero" id="top">
-  <div class="wrap">
-    <div>
-      <p class="eyebrow"><span data-lang="en">Academic performance tutor</span><span data-lang="es">Tutora de rendimiento académico</span></p>
-      <h1>
-        <span data-lang="en">Spanish, English and math tutoring in McAllen and online</span>
-        <span data-lang="es">Clases de español, inglés y matemáticas en McAllen y en línea</span>
-      </h1>
-      <p class="lead">
-        <span data-lang="en">Over 30 years of teaching, in English and Spanish. Small groups or one-on-one, for kids, teens and adults.</span>
-        <span data-lang="es">Más de 30 años de experiencia, en español e inglés. Grupos pequeños o clases privadas, para niños, jóvenes y adultos.</span>
-      </p>
-      <div class="cta">
-        <a class="btn" href="#request"><span data-lang="en">Request a class</span><span data-lang="es">Pedir una clase</span></a>
-        <a class="btn alt" href="tel:+19567398492">(956) 739-8492</a>
-      </div>
-      <ul class="chips">
-        <li><span data-lang="en">30+ years teaching</span><span data-lang="es">Más de 30 años enseñando</span></li>
-        <li><span data-lang="en">Bilingual</span><span data-lang="es">Bilingüe</span></li>
-        <li><span data-lang="en">Online and in person</span><span data-lang="es">En línea y presencial</span></li>
-        <li><span data-lang="en">Groups of 4 or fewer</span><span data-lang="es">Grupos de 4 o menos</span></li>
-      </ul>
+  <div class="slides" aria-roledescription="carousel" aria-label="Photos from our classes">
+    <figure class="slide slide-notebook on"><img src="img/notebook.jpg" alt="A student writing in Spanish in a notebook during an online lesson with Rosa" width="1300" height="975" fetchpriority="high"></figure>
+    <figure class="slide slide-flash"><img src="img/flashcards.jpg" alt="A young student pointing at Spanish vocabulary flashcards" width="1000" height="1333" loading="lazy"></figure>
+    <figure class="slide slide-online"><img src="img/online.jpg" alt="A student reading a Spanish book during an online lesson" width="828" height="920" loading="lazy"></figure>
+    <div class="slide-ctl" hidden>
+      <button type="button" class="pause" aria-pressed="false"><svg viewBox="0 0 14 14" aria-hidden="true"><path class="i-pause" d="M2 1h3.5v12H2zM8.5 1H12v12H8.5z"/><path class="i-play" d="M3 1l10 6-10 6z" style="display:none"/></svg><span class="visually-hidden"><span data-lang="en">Pause the photos</span><span data-lang="es">Pausar las fotos</span></span></button>
+      <button type="button" class="dot" aria-current="true"><span class="visually-hidden"><span data-lang="en">Photo 1</span><span data-lang="es">Foto 1</span></span></button>
+      <button type="button" class="dot" aria-current="false"><span class="visually-hidden"><span data-lang="en">Photo 2</span><span data-lang="es">Foto 2</span></span></button>
+      <button type="button" class="dot" aria-current="false"><span class="visually-hidden"><span data-lang="en">Photo 3</span><span data-lang="es">Foto 3</span></span></button>
     </div>
-    <img class="logo" src="img/logo.png" alt="Sistema de Español, R. Elizondo. Spanish, English and Math.">
+  </div>
+
+  <div class="container hero-text">
+  <h1 class="mark"><span class="w1" aria-hidden="true"><span>S</span><span>i</span><span>s</span><span>t</span><span>e</span><span>m</span><span>a</span></span><span class="visually-hidden">Sistema </span><span class="w2">de Español</span></h1>
+
+  <div class="hero-foot">
+    <p class="lead">
+      <span data-lang="en">Spanish, English and math tutoring in McAllen and online. <span class="call">Or call <a href="tel:+19567398492">(956) 739-8492</a>.</span></span>
+      <span data-lang="es">Clases de español, inglés y matemáticas en McAllen y en línea. <span class="call">O llame al <a href="tel:+19567398492">(956) 739-8492</a>.</span></span>
+    </p>
+    <p class="since">
+      <span data-lang="en"><strong>Teaching since 1992</strong>Rosa I. Elizondo, academic performance tutor</span>
+      <span data-lang="es"><strong>Enseñando desde 1992</strong>Rosa I. Elizondo, tutora de rendimiento académico</span>
+    </p>
+  </div>
+  </div>
+</section>
+
+<section class="intro" id="intro">
+  <div class="wrap">
+    <p class="lead">
+      <span data-lang="en">Over 30 years of teaching, in English and Spanish. Small groups or one-on-one, for kids, teens and adults.</span>
+      <span data-lang="es">Más de 30 años de experiencia, en español e inglés. Grupos pequeños o clases privadas, para niños, jóvenes y adultos.</span>
+    </p>
+    <ul class="chips">
+      <li><span data-lang="en">30+ years teaching</span><span data-lang="es">Más de 30 años enseñando</span></li>
+      <li><span data-lang="en">Bilingual</span><span data-lang="es">Bilingüe</span></li>
+      <li><span data-lang="en">Online and in person</span><span data-lang="es">En línea y presencial</span></li>
+      <li><span data-lang="en">Groups of 4 or fewer</span><span data-lang="es">Grupos de 4 o menos</span></li>
+    </ul>
   </div>
 </section>
 
@@ -353,6 +365,7 @@
   </div>
 </footer>
 
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.32/dist/lenis.min.js"></script>
 <script>
 (function(){
   // ================= Settings the site owner can fill in =================
@@ -371,18 +384,68 @@
 
   // ================= Language switch =================
   var root = document.documentElement;
+  var langBtns = document.querySelectorAll("[data-setlang]");
   function setLang(l){
     root.setAttribute("lang", l);
-    document.getElementById("btn-en").setAttribute("aria-pressed", String(l==="en"));
-    document.getElementById("btn-es").setAttribute("aria-pressed", String(l==="es"));
+    langBtns.forEach(function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-setlang")===l)); });
     try{ localStorage.setItem("lang", l); }catch(e){}
   }
   var saved=null; try{ saved=localStorage.getItem("lang"); }catch(e){}
   var start = saved || ((navigator.language||"").toLowerCase().indexOf("es")===0 ? "es" : "en");
   setLang(start);
-  document.getElementById("btn-en").onclick=function(){setLang("en")};
-  document.getElementById("btn-es").onclick=function(){setLang("es")};
+  langBtns.forEach(function(b){ b.addEventListener("click", function(){ setLang(b.getAttribute("data-setlang")); }); });
   document.getElementById("yr").textContent = new Date().getFullYear();
+
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  // ================= Smooth scrolling (Lenis), off when the visitor asks for less motion =================
+  var lenis = null;
+  if(window.Lenis && !reduceMotion.matches){
+    lenis = new window.Lenis({ autoRaf: true, anchors: { offset: -24 } });
+  }
+
+  // ================= Menu =================
+  var menu = document.getElementById("menu"), menuBtn = document.querySelector(".menu-btn");
+  function setMenu(open){
+    menu.classList.toggle("open", open);
+    menuBtn.setAttribute("aria-expanded", String(open));
+    document.body.classList.toggle("menu-open", open);
+    if(lenis){ open ? lenis.stop() : lenis.start(); }
+    if(open){ var first = menu.querySelector("a"); if(first) first.focus(); }
+  }
+  menuBtn.addEventListener("click", function(){ setMenu(menuBtn.getAttribute("aria-expanded")!=="true"); });
+  menu.querySelectorAll("a").forEach(function(a){ a.addEventListener("click", function(){ setMenu(false); }); });
+  document.addEventListener("keydown", function(e){
+    if(e.key==="Escape" && menu.classList.contains("open")){ setMenu(false); menuBtn.focus(); }
+  });
+
+  // ================= Photo slideshow on the first screen =================
+  (function(){
+    var slides = document.querySelectorAll(".slide"), ctl = document.querySelector(".slide-ctl");
+    if(slides.length < 2 || !ctl) return;
+    ctl.hidden = false;
+    var dots = ctl.querySelectorAll(".dot"), pauseBtn = ctl.querySelector(".pause");
+    var iPause = pauseBtn.querySelector(".i-pause"), iPlay = pauseBtn.querySelector(".i-play");
+    // phones lead with the tall flashcards photo, wider screens with the notebook
+    var cur = window.matchMedia("(max-width: 40rem)").matches ? 1 : 0, timer = null;
+    var playing = !reduceMotion.matches;
+    function show(i){
+      cur = (i + slides.length) % slides.length;
+      slides.forEach(function(s, k){ s.classList.toggle("on", k===cur); });
+      dots.forEach(function(d, k){ d.setAttribute("aria-current", String(k===cur)); });
+    }
+    function tick(){ show(cur + 1); }
+    function setPlaying(p){
+      playing = p; clearInterval(timer);
+      if(p) timer = setInterval(tick, 6000);
+      pauseBtn.setAttribute("aria-pressed", String(!p));
+      iPause.style.display = p ? "" : "none"; iPlay.style.display = p ? "none" : "";
+    }
+    dots.forEach(function(d, k){ d.addEventListener("click", function(){ show(k); if(playing) setPlaying(true); }); });
+    pauseBtn.addEventListener("click", function(){ setPlaying(!playing); });
+    document.addEventListener("visibilitychange", function(){ if(document.hidden) clearInterval(timer); else if(playing) setPlaying(true); });
+    show(cur); setPlaying(playing);
+  })();
 
   // ================= Reviews =================
   var link=document.getElementById("review-link");
