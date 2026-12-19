@@ -30,9 +30,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
-<!-- The first photo loads early: notebook.jpg on computers, flashcards.jpg on phones. Change these two names if you change the first slide or data-phone-first. -->
-<link rel="preload" as="image" href="img/notebook.jpg" media="(min-width: 40.01rem)">
-<link rel="preload" as="image" href="img/flashcards.jpg" media="(max-width: 40rem)">
+<!-- The first photo loads early: class-writing.jpg on computers, spelling-board.jpg on phones. Change these two names if you change the first slide or data-phone-first. -->
+<link rel="preload" as="image" href="img/class-writing.jpg" media="(min-width: 40.01rem)">
+<link rel="preload" as="image" href="img/spelling-board.jpg" media="(max-width: 40rem)">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.32/dist/lenis.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/atropos@2.0.2/atropos.min.css" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="css/site.css">
@@ -329,9 +329,10 @@
     <!-- SLIDESHOW PHOTOS: one <figure> per photo, shown in this order. Copy a line to add a photo, delete a line to remove one.
          data-focus="top", "center" or "bottom" picks which part of the photo stays in view when it gets cropped.
          data-phone-first marks the photo that phones show first (a tall photo looks best there). -->
-    <figure class="slide on"><img src="img/notebook.jpg" alt="A student writing in Spanish in a notebook during an online lesson with Rosa" width="1300" height="975" fetchpriority="high" data-focus="bottom"></figure>
-    <figure class="slide" data-phone-first><img src="img/flashcards.jpg" alt="A young student pointing at Spanish vocabulary flashcards" width="1000" height="1333" data-focus="top"></figure>
-    <figure class="slide"><img src="img/online.jpg" alt="A student reading a Spanish book during an online lesson" width="828" height="920" loading="lazy" data-focus="center"></figure>
+    <figure class="slide on"><img src="img/class-writing.jpg" alt="Two young students writing in their Spanish workbooks" width="1400" height="1050" fetchpriority="high" data-focus="center"></figure>
+    <figure class="slide" data-phone-first><img src="img/spelling-board.jpg" alt="A young student spelling a Spanish word on a whiteboard" width="1000" height="1333" data-focus="top"></figure>
+    <figure class="slide"><img src="img/group-class.jpg" alt="High school students working on Spanish at their desks with a tutor" width="1400" height="1050" loading="lazy" data-focus="center"></figure>
+    <figure class="slide"><img src="img/letter-cards.jpg" alt="A student spelling el vestido with letter cards" width="1000" height="1333" loading="lazy" data-focus="center"></figure>
     <div class="slide-ctl" hidden>
       <button type="button" class="pause" aria-pressed="false"><svg viewBox="0 0 14 14" aria-hidden="true"><path class="i-pause" d="M2 1h3.5v12H2zM8.5 1H12v12H8.5z"/><path class="i-play" d="M3 1l10 6-10 6z" style="display:none"/></svg><span class="visually-hidden"><span data-lang="en">Pause the photos</span><span data-lang="es">Pausar las fotos</span></span></button>
     </div>
@@ -471,10 +472,14 @@
     <h2 class="panel-title reveal"><span data-lang="en">In our classes</span><span data-lang="es">En nuestras clases</span></h2>
     <!-- CLASS PHOTOS: one <li> per photo. To add a photo, put the file in img/ and copy a line. To remove one, delete its line. Any number works. -->
     <ul class="collage">
-      <li><img src="img/notebook.jpg" alt="A student writing in Spanish in a notebook" width="1300" height="975" loading="lazy"></li>
-      <li><img src="img/flashcards.jpg" alt="A young student pointing at Spanish vocabulary flashcards" width="1000" height="1333" loading="lazy"></li>
-      <li><img src="img/whiteboard.jpg" alt="A whiteboard with a division problem and a fact family worked out in marker" width="1300" height="711" loading="lazy" data-focus="center"></li>
-      <li><img src="img/online.jpg" alt="A student reading a Spanish book during an online lesson" width="828" height="920" loading="lazy"></li>
+      <li><img src="img/syllables.jpg" alt="A student building Spanish syllables with letter tiles" width="1000" height="1333" loading="lazy" data-focus="center"></li>
+      <li><img src="img/math-pair.jpg" alt="Two students working on math problems" width="1000" height="1333" loading="lazy" data-focus="center"></li>
+      <li><img src="img/sentences.jpg" alt="A student writing Spanish sentences on a whiteboard" width="1080" height="810" loading="lazy" data-focus="center"></li>
+      <li><img src="img/fact-family.jpg" alt="A whiteboard with a division problem and a fact family worked out in marker" width="1000" height="1333" loading="lazy" data-focus="center"></li>
+      <li><img src="img/verb-poster.jpg" alt="A student drawing a Spanish vocabulary and verb poster" width="1400" height="1050" loading="lazy" data-focus="center"></li>
+      <li><img src="img/writing-boards.jpg" alt="Teen students writing Spanish paragraphs on whiteboards" width="720" height="960" loading="lazy" data-focus="center"></li>
+      <li><img src="img/ap-prep.jpg" alt="A student studying with an AP Spanish Language and Culture prep book" width="852" height="1280" loading="lazy" data-focus="bottom"></li>
+      <li><img src="img/word-search.jpg" alt="A student doing a Spanish verb word search" width="1000" height="1333" loading="lazy" data-focus="center"></li>
     </ul>
   </div>
 </section>

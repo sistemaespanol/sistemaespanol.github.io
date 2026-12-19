@@ -16,7 +16,7 @@
   --color-ink: oklch(24% 0.012 285); --color-ink-2: oklch(36% 0.012 285); --color-muted: oklch(50% 0.012 285);
   --color-rule: oklch(24% 0.012 285 / 0.18);
   --color-on-ink: oklch(96.6% 0.011 85);
-  --color-scrim: oklch(18% 0.01 285 / 0.55); --color-on-scrim-hover: oklch(100% 0 0 / 0.16);
+  --color-scrim: oklch(18% 0.01 285 / 0.72); --color-on-scrim-hover: oklch(100% 0 0 / 0.16);
 
   /* the seven colours of the logo, each set dark enough to read as large type on the paper */
   --color-logo-red: oklch(55% 0.2 27);
