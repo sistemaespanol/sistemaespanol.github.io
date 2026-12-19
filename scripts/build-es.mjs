@@ -18,11 +18,11 @@ let en = readFileSync(enPath, "utf8");
 // ---------- Spanish values for the <head> ----------
 const ES = {
   title: "Clases de matemáticas y español en McAllen, TX | Sistema de Español",
-  description: "Clases de matemáticas y español en McAllen, TX y en línea, para niños, jóvenes y adultos. También inglés, SAT Math, AP Spanish y TSI. Desde 1992.",
+  description: "Clases de matemáticas y español en McAllen, TX y en línea. CLEP Spanish para crédito de UTRGV, crédito por examen de Español 1, AP Spanish, SAT Math y TSI.",
   ogTitle: "Clases de matemáticas y español en McAllen, TX",
   ogDescription: "Clases de matemáticas y español en McAllen y en línea, para niños, jóvenes y adultos. Enseñando desde 1992.",
   ogImageAlt: "Sistema de Español R. Elizondo: clases de matemáticas y español, McAllen TX",
-  ldDescription: "Clases de matemáticas y español en McAllen, TX y en línea, para niños, jóvenes y adultos. También inglés, SAT Math, AP Spanish y TSI.",
+  ldDescription: "Clases de matemáticas y español en McAllen, TX y en línea, para niños, jóvenes y adultos. También preparación para CLEP Spanish (crédito de UTRGV), crédito por examen de Español 1 (UT High School, de 3.º a 12.º grado), inglés, SAT Math, AP Spanish y TSI.",
 };
 
 // Words in attributes (photo descriptions and labels) that have no Spanish span.

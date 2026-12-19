@@ -4,6 +4,8 @@ What this file is for: the three times of year to push harder, and what to post 
 
 Exam dates change every year. Before each push, check the real dates on the College Board site (AP and SAT) and ask the local colleges about TSI testing. Don't put a date in a post unless you checked it.
 
+For CLEP Spanish and Spanish 1 credit by exam, see the timing in `clep-and-credit-by-exam.md`.
+
 ## January and February: AP Spanish, SAT Math and TSI prep
 
 Why now: AP exams are in May, and spring is when many juniors and seniors take the SAT and the TSI. Families start thinking about it after the holidays.

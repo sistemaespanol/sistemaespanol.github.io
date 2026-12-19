@@ -45,6 +45,8 @@ People often post "Does anyone know a good math tutor?" Reply once, and say who 
 
 > ¡Hola! Le cuento que es el negocio de mi mamá: Sistema de Español R. Elizondo, en la Nolana. Lleva enseñando matemáticas y español desde 1992, en inglés o en español, en persona o en línea. Puede mandar su solicitud aquí: [link]
 
+For CLEP Spanish and credit-by-exam posts, see `clep-and-credit-by-exam.md`.
+
 ## Homeschool groups
 
 **English**

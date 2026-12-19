@@ -21,7 +21,8 @@ Handoff from a Claude chat on 2026-12-18. Melissa Elizondo is building this site
 - Teacher and director: Rosa I. Elizondo. Teaching since 1992. Bilingual. Bachelor's in Education, Master's in Psychopedagogy.
 - Location: McAllen, Texas, plus online classes.
 - Students: kids, teens and adults.
-- Subjects: Spanish (where it started), math at all levels in English or Spanish, English, AP Spanish (Language and Culture, and Literature), SAT Math, TSI.
+- Subjects: Spanish (where it started), math at all levels in English or Spanish, English, AP Spanish (Language and Culture, and Literature), SAT Math, TSI, CLEP Spanish (tests out of beginning Spanish at UTRGV; the site does not state a score), and a course for the Spanish 1 credit by exam through UT High School (grades 3 to 12).
+- AP record (from Melissa, 2026-12-18): about 50 students prepared for AP exams, all passed. Shown in the Results panel and the FAQ.
 - Phone (call or text): (956) 739-8492
 - Email: Sistemaespanol@gmail.com
 - TikTok: https://www.tiktok.com/@sistemadeespanol

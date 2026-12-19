@@ -81,11 +81,11 @@ Google gives one description box (750 characters max). No links, no prices, no p
 
 **English** (under 750 characters):
 
-> Sistema de Español R. Elizondo is a tutoring center in McAllen, Texas, for math and Spanish. Rosa I. Elizondo has taught here since 1992. She has a bachelor's in education and a master's in psychopedagogy, and she teaches in English and Spanish. Math goes from grades 1 to 6 up through geometry, precalculus and more, in either language. Spanish classes are for every level. We also tutor English and help students get ready for SAT Math, AP Spanish and the TSI. Come to class at our place on Nolana or join online. Students are kids, teens and adults, in groups of 4 at most or one on one. Until now families found us by word of mouth. Send a request through our website and we reply within one day.
+> Sistema de Español R. Elizondo is a tutoring center in McAllen, Texas, for math and Spanish. Rosa I. Elizondo has taught here since 1992. She has a bachelor's in education and a master's in psychopedagogy, and she teaches in English and Spanish. Math goes from grades 1 to 6 up through geometry, precalculus and more, in either language. Spanish classes are for every level. We also tutor English and help students get ready for SAT Math, AP Spanish and the TSI. Come to class at our place on Nolana or join online. Students are kids, teens and adults, in groups of 4 at most or one on one. We also prepare students for CLEP Spanish (UTRGV credit) and the Spanish 1 credit by exam. Send a request through our website and we reply within one day.
 
 **Español** (menos de 750 caracteres):
 
-> Sistema de Español R. Elizondo es un centro de tutorías en McAllen, Texas, de matemáticas y español. Rosa I. Elizondo enseña aquí desde 1992. Es Licenciada en Educación, tiene Maestría en Psicopedagogía y da clases en inglés y en español. En matemáticas vemos de 1.º a 6.º grado y también geometría, precálculo y más, en el idioma que prefiera su hijo. Las clases de español son para todos los niveles. También damos inglés y preparación para SAT Math, AP Spanish y el TSI. Las clases son aquí en la Nolana o en línea, para niños, jóvenes y adultos, en grupos de máximo 4 o individuales. Hasta ahora las familias nos conocían de boca en boca. Mándenos su solicitud por la página web y le respondemos en un día.
+> Sistema de Español R. Elizondo es un centro de tutorías en McAllen, Texas, de matemáticas y español. Rosa I. Elizondo enseña aquí desde 1992. Es Licenciada en Educación, tiene Maestría en Psicopedagogía y da clases en inglés y en español. En matemáticas vemos de 1.º a 6.º grado y también geometría, precálculo y más, en el idioma que prefiera su hijo. Las clases de español son para todos los niveles. También damos inglés y preparación para SAT Math, AP Spanish y el TSI. Las clases son aquí en la Nolana o en línea, para niños, jóvenes y adultos, en grupos de máximo 4 o individuales. También preparamos para CLEP Spanish (crédito de UTRGV) y el crédito por examen de Español 1. Mándenos su solicitud por la página web y le respondemos en un día.
 
 ## 8. Services
 
@@ -96,6 +96,8 @@ In the **Services** section, add these in this order. Leave every price box empt
 | Math tutoring, grades 1 to 6 | In English or Spanish. Small group or one on one. |
 | Geometry, precalculus and higher math | In English or Spanish. |
 | Spanish classes, all levels | For kids, teens and adults. |
+| CLEP Spanish prep | Test out of beginning Spanish at UTRGV and get the college credit. |
+| Spanish 1 credit by exam prep | UT High School credit by exam, grades 3 to 12. |
 | English tutoring | |
 | SAT Math prep | Set of 4 small-group classes. |
 | AP Spanish Language and Culture prep | Set of 4 small-group classes. |
