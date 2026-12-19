@@ -4,7 +4,9 @@ Handoff from a Claude chat on 2026-12-18. Melissa Elizondo is building this site
 
 ## What is in this folder
 
-- `index.html` is the current draft. One file, with the CSS and JavaScript inside it. Treat it as the source of truth for content.
+- `index.html` is the site: all the content and the JavaScript. Treat it as the source of truth for content.
+- `css/` holds the look: `tokens.css` (colours, fonts, sizes), `base.css` (Hallmark base rules), `site.css` (everything else, including the small movements).
+- `docs/photos.md` explains how to swap, add or remove photos. Keep it current when photo markup changes.
 - `img/` holds the logo and four class photos the draft uses.
 - `docs/reel-notes.md` is the design advice Melissa wants applied (from an Instagram reel and the article behind it).
 - `docs/reel-caption-screenshot.png` is her screenshot of the reel's caption.
@@ -40,7 +42,7 @@ Finished in the draft:
 
 - All sections: top section, classes, prices, results, about, photo gallery, reviews, request form, contact, footer.
 - Language switch that remembers the choice.
-- Look based on the rainbow colors in the logo (Fredoka and Nunito fonts).
+- Redesign (2026-12-18, Hallmark custom route, modelled on the layout of a site Melissa likes, no flowers): the name huge in the logo's seven colours over a photo slideshow, a floating "Schedule a class" pill and round menu button that stay on screen, colour panels with round tops. Fonts: League Spartan and Nunito. Lenis smooth scrolling, Atropos tilt on the class photos (mouse only), small movements that all switch off under reduced motion.
 - "Leave a review" button linked to the review Google Form.
 - Reviews (done 2026-12-18): the review form's responses sheet has an `Aprobadas` tab, published to the web as CSV (only that tab), and `REVIEWS_CSV_URL` points to it. The site shows its rows in order: first 6, then "See all". A row with a rating and no comment shows as stars only. Approving a review means copying its row from "Form Responses 1" into `Aprobadas`; no code change. Keep reviews in the writer's own words, untranslated.
 

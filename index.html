@@ -12,98 +12,7 @@
 <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="img/notebook.jpg">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.32/dist/lenis.css">
-<style>
-  :root{
-    --red:#e03a3e; --orange:#f08a2c; --yellow:#f6b820; --green:#7cbf3f;
-    --blue:#1e9be0; --pink:#e26ab6; --purple:#5b3a9a;
-    --ink:#33323a; --soft:#6b6a73; --cream:#fffaf2; --line:#eadfce;
-  }
-  *{box-sizing:border-box}
-  [hidden]{display:none !important}
-  body{margin:0;font-family:Nunito,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
-  h1,h2,h3{font-family:Fredoka,Nunito,system-ui,sans-serif;font-weight:600;line-height:1.2;margin:0 0 .5em}
-  h1{font-size:clamp(2rem,6vw,3.2rem)}
-  h2{font-size:clamp(1.6rem,4.5vw,2.2rem)}
-  h3{font-size:1.2rem}
-  p{margin:0 0 1em}
-  a{color:var(--purple)}
-  img{max-width:100%;display:block}
-  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-  .stripe{height:6px;background:linear-gradient(90deg,var(--red) 0 14.28%,var(--orange) 0 28.57%,var(--yellow) 0 42.85%,var(--green) 0 57.14%,var(--blue) 0 71.42%,var(--pink) 0 85.71%,var(--purple) 0)}
-
-  .btn{display:inline-block;border:0;border-radius:999px;padding:12px 22px;font:700 1rem Nunito,sans-serif;text-decoration:none;cursor:pointer;background:var(--purple);color:#fff}
-  .btn:hover{filter:brightness(1.1)}
-  .btn.alt{background:#fff;color:var(--purple);border:2px solid var(--purple)}
-  .btn.small{padding:8px 16px;font-size:.95rem}
-
-  section{padding:44px 0}
-  section.tint{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .sub{color:var(--soft);max-width:60ch}
-
-  .grid{display:grid;gap:16px;margin-top:22px}
-  @media(min-width:620px){.grid{grid-template-columns:repeat(2,1fr)}}
-  @media(min-width:900px){.grid.three{grid-template-columns:repeat(3,1fr)}}
-  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;border-top:5px solid var(--purple)}
-  .card.c1{border-top-color:var(--red)} .card.c2{border-top-color:var(--orange)} .card.c3{border-top-color:var(--yellow)}
-  .card.c4{border-top-color:var(--green)} .card.c5{border-top-color:var(--blue)} .card.c6{border-top-color:var(--pink)}
-  .card p{margin:0;color:var(--soft)}
-
-  .prices{width:100%;border-collapse:collapse;margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
-  .prices th,.prices td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
-  .prices tr:last-child td{border-bottom:0}
-  .prices th{background:#f7efe2;font-family:Fredoka,sans-serif}
-  .prices td.amt{white-space:nowrap;font-weight:700;color:var(--purple)}
-  .prices small{display:block;color:var(--soft);font-weight:400}
-  .note{background:#fff7dd;border:1px solid #f1dc9b;border-radius:12px;padding:14px 16px;margin-top:16px}
-
-  .result{display:flex;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:20px}
-  .score{flex:0 0 auto;width:84px;height:84px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--purple));color:#fff;display:grid;place-items:center;font:600 2.6rem Fredoka,sans-serif}
-  .result p{margin:0}
-
-  .about{display:grid;gap:24px}
-  .about.one>div{max-width:62ch}
-  .about ul{padding-left:1.2em;margin:0}
-  .about li{margin-bottom:.4em}
-
-  .photos{display:grid;gap:12px;margin-top:22px;grid-template-columns:repeat(2,1fr)}
-  .photos img{width:100%;height:100%;object-fit:cover;border-radius:14px;aspect-ratio:1/1;background:#eee}
-  .photos .p-board img{object-position:78% 50%}
-  .photos .p-online img{object-position:50% 60%}
-  @media(min-width:820px){.photos{grid-template-columns:repeat(4,1fr)}}
-  .about-img{border-radius:16px;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 80%}
-
-  .reviews .empty{background:#fff;border:2px dashed var(--line);border-radius:16px;padding:22px;text-align:center}
-  .review{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
-  .stars{color:#e8a400;letter-spacing:2px;font-size:1.1rem}
-  .review{display:flex;flex-direction:column}
-  .review p{margin:.4em 0 .6em;white-space:pre-line}
-  .review p.clamp{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
-  .review .more{align-self:flex-start;border:0;background:none;padding:0 0 .6em;color:var(--purple);font:700 .95rem Nunito,sans-serif;cursor:pointer;text-decoration:underline}
-  .review .who{font-weight:700;margin-top:auto}
-  .review .what{color:var(--soft);font-size:.9rem}
-  #review-list{margin-bottom:18px}
-  #review-list:empty{display:none}
-  .review.extra{display:none}
-  #review-list.all .review.extra{display:flex}
-  .review-actions{display:flex;flex-wrap:wrap;gap:10px}
-
-  form{display:grid;gap:14px;margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
-  label{font-weight:700;display:grid;gap:6px;font-size:.95rem}
-  input,select,textarea{font:inherit;padding:11px 12px;border:1.5px solid #d9cdb9;border-radius:10px;background:#fffdf9;width:100%}
-  input:focus,select:focus,textarea:focus{outline:3px solid #cdbbf0;border-color:var(--purple)}
-  .row{display:grid;gap:14px}
-  @media(min-width:620px){.row{grid-template-columns:1fr 1fr}}
-  .ok{display:none;background:#e8f6dc;border:1px solid #b9de9b;border-radius:12px;padding:14px 16px}
-
-  .contact{display:grid;gap:12px;margin-top:18px}
-  .contact a{font-weight:700}
-  .social{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-
-  footer{background:var(--ink);color:#e9e6ee;padding:28px 0;font-size:.95rem}
-  footer a{color:#fff}
-  .skip{position:absolute;left:-999px}
-  .skip:focus{left:10px;top:10px;background:#fff;padding:8px;z-index:20}
-</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/atropos@2.0.2/atropos.min.css">
 <link rel="stylesheet" href="css/site.css">
 <script type="application/ld+json">
 {
@@ -163,14 +72,14 @@
 <main id="main">
 <section class="hero" id="top">
   <div class="slides" aria-roledescription="carousel" aria-label="Photos from our classes">
-    <figure class="slide slide-notebook on"><img src="img/notebook.jpg" alt="A student writing in Spanish in a notebook during an online lesson with Rosa" width="1300" height="975" fetchpriority="high"></figure>
-    <figure class="slide slide-flash"><img src="img/flashcards.jpg" alt="A young student pointing at Spanish vocabulary flashcards" width="1000" height="1333" loading="lazy"></figure>
-    <figure class="slide slide-online"><img src="img/online.jpg" alt="A student reading a Spanish book during an online lesson" width="828" height="920" loading="lazy"></figure>
+    <!-- SLIDESHOW PHOTOS: one <figure> per photo, shown in this order. Copy a line to add a photo, delete a line to remove one.
+         data-focus="top", "center" or "bottom" picks which part of the photo stays in view when it gets cropped.
+         data-phone-first marks the photo that phones show first (a tall photo looks best there). -->
+    <figure class="slide on"><img src="img/notebook.jpg" alt="A student writing in Spanish in a notebook during an online lesson with Rosa" width="1300" height="975" fetchpriority="high" data-focus="bottom"></figure>
+    <figure class="slide" data-phone-first><img src="img/flashcards.jpg" alt="A young student pointing at Spanish vocabulary flashcards" width="1000" height="1333" loading="lazy" data-focus="top"></figure>
+    <figure class="slide"><img src="img/online.jpg" alt="A student reading a Spanish book during an online lesson" width="828" height="920" loading="lazy" data-focus="center"></figure>
     <div class="slide-ctl" hidden>
       <button type="button" class="pause" aria-pressed="false"><svg viewBox="0 0 14 14" aria-hidden="true"><path class="i-pause" d="M2 1h3.5v12H2zM8.5 1H12v12H8.5z"/><path class="i-play" d="M3 1l10 6-10 6z" style="display:none"/></svg><span class="visually-hidden"><span data-lang="en">Pause the photos</span><span data-lang="es">Pausar las fotos</span></span></button>
-      <button type="button" class="dot" aria-current="true"><span class="visually-hidden"><span data-lang="en">Photo 1</span><span data-lang="es">Foto 1</span></span></button>
-      <button type="button" class="dot" aria-current="false"><span class="visually-hidden"><span data-lang="en">Photo 2</span><span data-lang="es">Foto 2</span></span></button>
-      <button type="button" class="dot" aria-current="false"><span class="visually-hidden"><span data-lang="en">Photo 3</span><span data-lang="es">Foto 3</span></span></button>
     </div>
   </div>
 
@@ -179,8 +88,8 @@
 
   <div class="hero-foot">
     <p class="lead">
-      <span data-lang="en">Spanish, English and math tutoring in McAllen and online. <span class="call">Or call <a href="tel:+19567398492">(956) 739-8492</a>.</span></span>
-      <span data-lang="es">Clases de español, inglés y matemáticas en McAllen y en línea. <span class="call">O llame al <a href="tel:+19567398492">(956) 739-8492</a>.</span></span>
+      <span data-lang="en">Spanish, English and math tutoring in McAllen, Texas and online. <span class="call">Or call <a href="tel:+19567398492">(956) 739-8492</a>.</span></span>
+      <span data-lang="es">Clases de español, inglés y matemáticas en McAllen, Texas y en línea. <span class="call">O llame al <a href="tel:+19567398492">(956) 739-8492</a>.</span></span>
     </p>
     <p class="since">
       <span data-lang="en"><strong>Teaching since 1992</strong>Rosa I. Elizondo, academic performance tutor</span>
@@ -190,124 +99,143 @@
   </div>
 </section>
 
-<section class="intro" id="intro">
-  <div class="wrap">
-    <p class="lead">
-      <span data-lang="en">Over 30 years of teaching, in English and Spanish. Small groups or one-on-one, for kids, teens and adults.</span>
-      <span data-lang="es">Más de 30 años de experiencia, en español e inglés. Grupos pequeños o clases privadas, para niños, jóvenes y adultos.</span>
-    </p>
-    <ul class="chips">
-      <li><span data-lang="en">30+ years teaching</span><span data-lang="es">Más de 30 años enseñando</span></li>
-      <li><span data-lang="en">Bilingual</span><span data-lang="es">Bilingüe</span></li>
-      <li><span data-lang="en">Online and in person</span><span data-lang="es">En línea y presencial</span></li>
-      <li><span data-lang="en">Groups of 4 or fewer</span><span data-lang="es">Grupos de 4 o menos</span></li>
+<section class="welcome" id="welcome">
+  <span class="glyph g-q" aria-hidden="true">¿</span>
+  <span class="glyph g-div" aria-hidden="true">÷</span>
+  <div class="container welcome-in">
+    <div>
+      <h2 class="reveal"><span data-lang="en">Spanish started it all. Families kept asking for more.</span><span data-lang="es">Todo empezó con el español. Las familias pedían más.</span></h2>
+      <p class="welcome-p reveal">
+        <span data-lang="en">So over the years we added math, English and test prep. Small groups or one-on-one, for kids, teens and adults, in English or Spanish.</span>
+        <span data-lang="es">Con los años agregamos matemáticas, inglés y preparación para exámenes. Grupos pequeños o clases privadas, para niños, jóvenes y adultos, en español o en inglés.</span>
+      </p>
+    </div>
+    <p class="badge reveal"><span data-lang="en"><b>30+</b>years teaching</span><span data-lang="es"><b>30+</b>años enseñando</span></p>
+  </div>
+</section>
+
+<section class="panel p-classes" id="classes">
+  <div class="container">
+    <h2 class="panel-title reveal"><span data-lang="en">What we teach</span><span data-lang="es">Lo que enseñamos</span></h2>
+    <ul class="tiles">
+      <li class="tile t-spanish reveal"><h3><span data-lang="en">Spanish</span><span data-lang="es">Español</span></h3>
+        <p><span data-lang="en">All levels, for kids, teens and adults. This is where it all began.</span><span data-lang="es">Todos los niveles, para niños, jóvenes y adultos. Aquí empezó todo.</span></p>
+        <span class="sym" aria-hidden="true">ñ</span></li>
+      <li class="tile t-math reveal"><h3><span data-lang="en">Math, all levels</span><span data-lang="es">Matemáticas, todos los niveles</span></h3>
+        <p><span data-lang="en">Grades 1 to 6, plus geometry, precalculus and more. In English or Spanish.</span><span data-lang="es">De 1.º a 6.º grado, además de geometría, precálculo y más. En español o en inglés.</span></p>
+        <span class="sym" aria-hidden="true">π</span></li>
+      <li class="tile t-english reveal"><h3><span data-lang="en">English</span><span data-lang="es">Inglés</span></h3>
+        <p><span data-lang="en">For students who need extra support. Tell us what your student needs.</span><span data-lang="es">Para estudiantes que necesitan apoyo. Cuéntenos qué necesita su estudiante.</span></p>
+        <span class="sym" aria-hidden="true">Aa</span></li>
+      <li class="tile t-tsi reveal"><h3>TSI</h3>
+        <p><span data-lang="en">Placement test prep, small groups.</span><span data-lang="es">Preparación para el examen, en grupos pequeños.</span></p>
+        <span class="sym" aria-hidden="true">√</span></li>
+      <li class="tile t-ap reveal"><h3>AP Spanish</h3>
+        <p><span data-lang="en">Language and Culture, and Literature. Small groups.</span><span data-lang="es">Language and Culture, y Literature. En grupos pequeños.</span></p>
+        <span class="sym" aria-hidden="true">¡!</span></li>
+      <li class="tile t-sat reveal"><h3>SAT Math</h3>
+        <p><span data-lang="en">Prep for the math section, small groups.</span><span data-lang="es">Preparación para la parte de matemáticas, en grupos pequeños.</span></p>
+        <span class="sym" aria-hidden="true">=</span></li>
+      <li class="tile t-private reveal"><h3><span data-lang="en">One-on-one</span><span data-lang="es">Uno a uno</span></h3>
+        <p><span data-lang="en">A private class in any subject.</span><span data-lang="es">Clase privada de cualquier materia.</span></p>
+        <span class="sym" aria-hidden="true">+</span></li>
     </ul>
   </div>
 </section>
 
-<section class="tint" id="classes">
-  <div class="wrap">
-    <h2><span data-lang="en">What we teach</span><span data-lang="es">Lo que enseñamos</span></h2>
-    <p class="sub"><span data-lang="en">Spanish started it all. Over the years we added math, English and test prep, because families kept asking.</span><span data-lang="es">Todo empezó con el español. Con los años agregamos matemáticas, inglés y preparación para exámenes, porque las familias lo pedían.</span></p>
-    <div class="grid three">
-      <div class="card c1"><h3><span data-lang="en">Spanish</span><span data-lang="es">Español</span></h3>
-        <p><span data-lang="en">Tutoring in Spanish, all levels. For anyone who wants to learn: kids, teens and adults.</span><span data-lang="es">Clases de español, todos los niveles. Para todos los que quieran aprender: niños, jóvenes y adultos.</span></p></div>
-      <div class="card c2"><h3><span data-lang="en">Math, all levels</span><span data-lang="es">Matemáticas, todos los niveles</span></h3>
-        <p><span data-lang="en">Grades 1 to 6, plus geometry, precalculus and more. Taught in English or Spanish.</span><span data-lang="es">De 1.º a 6.º grado, además de geometría, precálculo y más. En español o en inglés.</span></p></div>
-      <div class="card c3"><h3><span data-lang="en">English</span><span data-lang="es">Inglés</span></h3>
-        <p><span data-lang="en">English tutoring for students who need extra support. Message us about your student's needs.</span><span data-lang="es">Clases de inglés para estudiantes que necesitan apoyo. Escríbanos y cuéntenos qué necesita su estudiante.</span></p></div>
-      <div class="card c4"><h3>AP Spanish</h3>
-        <p><span data-lang="en">Prep for AP Spanish Language and Culture and AP Spanish Literature, in small groups.</span><span data-lang="es">Preparación para AP Spanish Language and Culture y AP Spanish Literature, en grupos pequeños.</span></p></div>
-      <div class="card c5"><h3>SAT Math</h3>
-        <p><span data-lang="en">Small-group prep for the math section of the SAT.</span><span data-lang="es">Preparación en grupos pequeños para la parte de matemáticas del SAT.</span></p></div>
-      <div class="card c6"><h3>TSI</h3>
-        <p><span data-lang="en">Small-group prep for the TSI placement test.</span><span data-lang="es">Preparación en grupos pequeños para el examen TSI.</span></p></div>
+<section class="panel p-prices" id="prices">
+  <div class="container">
+    <div class="panel-head">
+      <h2 class="panel-title reveal"><span data-lang="en">Prices</span><span data-lang="es">Precios</span></h2>
+      <p class="panel-sub reveal"><span data-lang="en">Monthly classes are one hour a week, at the same time every week.</span><span data-lang="es">Las clases mensuales son una hora por semana, en el mismo horario cada semana.</span></p>
     </div>
-  </div>
-</section>
-
-<section id="prices">
-  <div class="wrap">
-    <h2><span data-lang="en">Prices</span><span data-lang="es">Precios</span></h2>
-    <p class="sub"><span data-lang="en">Monthly classes are one hour a week, at the same time every week.</span><span data-lang="es">Las clases mensuales son una hora por semana, en el mismo horario cada semana.</span></p>
-
-    <table class="prices">
-      <thead><tr><th><span data-lang="en">Class</span><span data-lang="es">Clase</span></th><th><span data-lang="en">Price</span><span data-lang="es">Precio</span></th></tr></thead>
-      <tbody>
-        <tr><td><span data-lang="en">Spanish</span><span data-lang="es">Español</span><small><span data-lang="en">1 hour a week</span><span data-lang="es">1 hora por semana</span></small></td><td class="amt">$110 <small><span data-lang="en">per month</span><span data-lang="es">al mes</span></small></td></tr>
-        <tr><td><span data-lang="en">Math, grades 1 to 6</span><span data-lang="es">Matemáticas, 1.º a 6.º grado</span><small><span data-lang="en">1 hour a week</span><span data-lang="es">1 hora por semana</span></small></td><td class="amt">$110 <small><span data-lang="en">per month</span><span data-lang="es">al mes</span></small></td></tr>
-        <tr><td><span data-lang="en">Advanced math (geometry, precalculus, etc.)</span><span data-lang="es">Matemáticas avanzadas (geometría, precálculo, etc.)</span><small><span data-lang="en">1 hour a week</span><span data-lang="es">1 hora por semana</span></small></td><td class="amt">$120 <small><span data-lang="en">per month</span><span data-lang="es">al mes</span></small></td></tr>
-        <tr><td><span data-lang="en">Private one-on-one</span><span data-lang="es">Clase privada, uno a uno</span><small><span data-lang="en">Any subject</span><span data-lang="es">Cualquier materia</span></small></td><td class="amt">$45 <small><span data-lang="en">per hour</span><span data-lang="es">por hora</span></small></td></tr>
-        <tr><td>AP Spanish<small><span data-lang="en">Small group, 4 classes</span><span data-lang="es">Grupo pequeño, 4 clases</span></small></td><td class="amt">$120</td></tr>
-        <tr><td>SAT Math<small><span data-lang="en">Small group, 4 classes</span><span data-lang="es">Grupo pequeño, 4 clases</span></small></td><td class="amt">$130</td></tr>
-        <tr><td>TSI<small><span data-lang="en">Small group, 4 classes</span><span data-lang="es">Grupo pequeño, 4 clases</span></small></td><td class="amt">$130</td></tr>
-        <tr><td><span data-lang="en">English</span><span data-lang="es">Inglés</span></td><td class="amt"><span data-lang="en">Ask us</span><span data-lang="es">Pregunte</span></td></tr>
-      </tbody>
-    </table>
-
-    <div class="note">
-      <p style="margin:0 0 .5em"><strong><span data-lang="en">Yearly fees:</span><span data-lang="es">Pagos anuales:</span></strong>
+    <dl class="plist">
+      <div class="prow"><dt><span data-lang="en">Spanish</span><span data-lang="es">Español</span><small><span data-lang="en">1 hour a week</span><span data-lang="es">1 hora por semana</span></small></dt><dd>$110<small><span data-lang="en">per month</span><span data-lang="es">al mes</span></small></dd></div>
+      <div class="prow"><dt><span data-lang="en">Math, grades 1 to 6</span><span data-lang="es">Matemáticas, 1.º a 6.º grado</span><small><span data-lang="en">1 hour a week</span><span data-lang="es">1 hora por semana</span></small></dt><dd>$110<small><span data-lang="en">per month</span><span data-lang="es">al mes</span></small></dd></div>
+      <div class="prow"><dt><span data-lang="en">Advanced math (geometry, precalculus, etc.)</span><span data-lang="es">Matemáticas avanzadas (geometría, precálculo, etc.)</span><small><span data-lang="en">1 hour a week</span><span data-lang="es">1 hora por semana</span></small></dt><dd>$120<small><span data-lang="en">per month</span><span data-lang="es">al mes</span></small></dd></div>
+      <div class="prow"><dt><span data-lang="en">Private one-on-one</span><span data-lang="es">Clase privada, uno a uno</span><small><span data-lang="en">Any subject</span><span data-lang="es">Cualquier materia</span></small></dt><dd>$45<small><span data-lang="en">per hour</span><span data-lang="es">por hora</span></small></dd></div>
+      <div class="prow"><dt>AP Spanish<small><span data-lang="en">Small group, 4 classes</span><span data-lang="es">Grupo pequeño, 4 clases</span></small></dt><dd>$120</dd></div>
+      <div class="prow"><dt>SAT Math<small><span data-lang="en">Small group, 4 classes</span><span data-lang="es">Grupo pequeño, 4 clases</span></small></dt><dd>$130</dd></div>
+      <div class="prow"><dt>TSI<small><span data-lang="en">Small group, 4 classes</span><span data-lang="es">Grupo pequeño, 4 clases</span></small></dt><dd>$130</dd></div>
+      <div class="prow"><dt><span data-lang="en">English</span><span data-lang="es">Inglés</span></dt><dd class="ask"><span data-lang="en">Ask us</span><span data-lang="es">Pregunte</span></dd></div>
+    </dl>
+    <div class="fees reveal">
+      <p><strong><span data-lang="en">Yearly fees:</span><span data-lang="es">Pagos anuales:</span></strong>
         <span data-lang="en">$70 enrollment and $40 materials, paid each year.</span><span data-lang="es">$70 de inscripción y $40 de material, cada año.</span></p>
-      <p style="margin:0"><span data-lang="en">Groups have 4 students at most, and we can start a group with just one student. Days and times are set with each family.</span><span data-lang="es">Los grupos son de 4 estudiantes como máximo, y podemos empezar un grupo con una sola persona. Los días y horarios se acuerdan con cada familia.</span></p>
+      <p><span data-lang="en">Groups have 4 students at most, and we can start a group with just one student. Days and times are set with each family.</span><span data-lang="es">Los grupos son de 4 estudiantes como máximo, y podemos empezar un grupo con una sola persona. Los días y horarios se acuerdan con cada familia.</span></p>
     </div>
   </div>
 </section>
 
-<section class="tint" id="results">
-  <div class="wrap">
-    <h2><span data-lang="en">Results</span><span data-lang="es">Resultados</span></h2>
-    <div class="result">
-      <div class="score" aria-hidden="true">5</div>
-      <p><strong><span data-lang="en">A 5 on the 2025 AP Spanish Language and Culture exam.</span><span data-lang="es">Un 5 en el examen AP Spanish Language and Culture de 2025.</span></strong><br>
-        <span data-lang="en">That is the top score. Some of our students have been with us for many years.</span><span data-lang="es">Es la calificación más alta. Algunos de nuestros estudiantes llevan muchos años con nosotros.</span></p>
-    </div>
-  </div>
-</section>
-
-<section id="about">
-  <div class="wrap about one">
+<section class="panel p-results" id="results">
+  <div class="container results-in">
+    <p class="five" aria-hidden="true">5</p>
     <div>
-      <h2><span data-lang="en">About Rosa Elizondo</span><span data-lang="es">Sobre Rosa Elizondo</span></h2>
-      <p><span data-lang="en">Rosa I. Elizondo is the teacher and director of Sistema de Español R. Elizondo. She has been teaching since 1992 and works in both English and Spanish.</span><span data-lang="es">Rosa I. Elizondo es la maestra y directora de Sistema de Español R. Elizondo. Enseña desde 1992 y trabaja en español y en inglés.</span></p>
-      <ul>
-        <li><span data-lang="en">Bachelor's degree in Education</span><span data-lang="es">Licenciada en Educación</span></li>
-        <li><span data-lang="en">Master's degree in Psychopedagogy</span><span data-lang="es">Maestría en Psicopedagogía</span></li>
+      <h2 class="reveal"><span data-lang="en">A 5 on the 2025 AP Spanish Language and Culture exam.</span><span data-lang="es">Un 5 en el examen AP Spanish Language and Culture de 2025.</span></h2>
+      <p class="results-p reveal"><span data-lang="en">That is the top score. Some of our students have been with us for many years.</span><span data-lang="es">Es la calificación más alta. Algunos de nuestros estudiantes llevan muchos años con nosotros.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="panel p-about" id="about">
+  <div class="container about-in">
+    <!-- PHOTO OF ROSA: save it as img/rosa.jpg (a tall photo works best). Until that file exists, the dashed placeholder shows. -->
+    <figure class="portrait" data-slot>
+      <img src="img/rosa.jpg" alt="Rosa I. Elizondo" width="800" height="1000" loading="lazy" data-optional>
+      <figcaption class="slot-note"><span data-lang="en">Photo of Rosa goes here</span><span data-lang="es">Aquí va una foto de Rosa</span><small>img/rosa.jpg</small></figcaption>
+    </figure>
+    <div>
+      <h2 class="panel-title reveal"><span data-lang="en">About Rosa Elizondo</span><span data-lang="es">Sobre Rosa Elizondo</span></h2>
+      <p class="about-p reveal"><span data-lang="en">Rosa I. Elizondo is the teacher and director of Sistema de Español R. Elizondo. She has been teaching since 1992 and works in both English and Spanish.</span><span data-lang="es">Rosa I. Elizondo es la maestra y directora de Sistema de Español R. Elizondo. Enseña desde 1992 y trabaja en español y en inglés.</span></p>
+      <ul class="about-list reveal">
+        <li><span data-lang="en">Bachelor’s degree in Education</span><span data-lang="es">Licenciada en Educación</span></li>
+        <li><span data-lang="en">Master’s degree in Psychopedagogy</span><span data-lang="es">Maestría en Psicopedagogía</span></li>
         <li><span data-lang="en">Spanish for kids, teens and adults</span><span data-lang="es">Español para niños, jóvenes y adultos</span></li>
         <li><span data-lang="en">Math in both languages, at every level</span><span data-lang="es">Matemáticas en los dos idiomas, en todos los niveles</span></li>
-        <li><span data-lang="en">A focus on each student's progress and moving ahead in school</span><span data-lang="es">Enfoque en el progreso de cada estudiante y en que avance en la escuela</span></li>
+        <li><span data-lang="en">A focus on each student’s progress and moving ahead in school</span><span data-lang="es">Enfoque en el progreso de cada estudiante y en que avance en la escuela</span></li>
       </ul>
     </div>
-    <!-- Add a photo of Rosa here when we have one -->
   </div>
 </section>
 
-<section class="tint" id="gallery">
-  <div class="wrap">
-    <h2><span data-lang="en">In our classes</span><span data-lang="es">En nuestras clases</span></h2>
-    <div class="photos">
-      <div><img src="img/notebook.jpg" alt="A student writing in Spanish in a notebook" loading="lazy"></div>
-      <div><img src="img/flashcards.jpg" alt="A young student pointing at Spanish vocabulary flashcards" loading="lazy"></div>
-      <div class="p-board"><img src="img/whiteboard.jpg" alt="A whiteboard with a division problem and a fact family worked out in marker" loading="lazy"></div>
-      <div class="p-online"><img src="img/online.jpg" alt="A student reading a Spanish book during an online lesson" loading="lazy"></div>
-    </div>
+<section class="panel p-gallery" id="gallery">
+  <div class="container">
+    <h2 class="panel-title reveal"><span data-lang="en">In our classes</span><span data-lang="es">En nuestras clases</span></h2>
+    <!-- CLASS PHOTOS: one <li> per photo. To add a photo, put the file in img/ and copy a line. To remove one, delete its line. Any number works. -->
+    <ul class="collage">
+      <li><img src="img/notebook.jpg" alt="A student writing in Spanish in a notebook" width="1300" height="975" loading="lazy"></li>
+      <li><img src="img/flashcards.jpg" alt="A young student pointing at Spanish vocabulary flashcards" width="1000" height="1333" loading="lazy"></li>
+      <li><img src="img/whiteboard.jpg" alt="A whiteboard with a division problem and a fact family worked out in marker" width="1000" height="750" loading="lazy" data-focus="center"></li>
+      <li><img src="img/online.jpg" alt="A student reading a Spanish book during an online lesson" width="828" height="920" loading="lazy"></li>
+    </ul>
   </div>
 </section>
 
-<section class="reviews" id="reviews">
-  <div class="wrap">
-    <h2><span data-lang="en">What families say</span><span data-lang="es">Lo que dicen las familias</span></h2>
+<section class="panel p-reviews reviews" id="reviews">
+  <div class="container">
+    <h2 class="panel-title reveal"><span data-lang="en">What families say</span><span data-lang="es">Lo que dicen las familias</span></h2>
     <div id="review-list"></div>
-    <div class="empty" id="review-empty">
+    <p class="review-status" id="review-loading" role="status"><span data-lang="en">Loading reviews…</span><span data-lang="es">Cargando reseñas…</span></p>
+    <div class="empty" id="review-error" hidden>
+      <p><span data-lang="en">The reviews could not load just now. Please refresh the page to try again.</span><span data-lang="es">Las reseñas no se pudieron cargar en este momento. Vuelva a cargar la página para intentarlo de nuevo.</span></p>
+    </div>
+    <div class="empty" id="review-empty" hidden>
       <p><span data-lang="en">Reviews are on the way. Already a student or parent with us? We would love to hear from you.</span><span data-lang="es">Pronto habrá reseñas aquí. ¿Ya es estudiante o padre de familia con nosotros? Nos encantaría saber de usted.</span></p>
       <a class="btn small" id="review-link" href="#" hidden target="_blank" rel="noopener"><span data-lang="en">Leave a review</span><span data-lang="es">Dejar una reseña</span></a>
     </div>
   </div>
 </section>
 
-<section class="tint" id="request">
-  <div class="wrap">
-    <h2><span data-lang="en">Request a class</span><span data-lang="es">Pedir una clase</span></h2>
-    <p class="sub"><span data-lang="en">Tell us a little about your student and we will get back to you. You can also call or text (956) 739-8492.</span><span data-lang="es">Cuéntenos un poco sobre su estudiante y le responderemos. También puede llamar o mandar mensaje al (956) 739-8492.</span></p>
+<section class="panel p-request" id="request">
+  <div class="container request-in">
+    <div>
+      <h2 class="panel-title reveal"><span data-lang="en">Request a class</span><span data-lang="es">Pedir una clase</span></h2>
+      <p class="panel-sub reveal"><span data-lang="en">Tell us a little about your student and we will get back to you. You can also call or text <a href="tel:+19567398492">(956) 739-8492</a>.</span><span data-lang="es">Cuéntenos un poco sobre su estudiante y le responderemos. También puede llamar o mandar mensaje al <a href="tel:+19567398492">(956) 739-8492</a>.</span></p>
+      <ul class="contact">
+        <li><span data-lang="en">Email</span><span data-lang="es">Correo</span> <a href="mailto:Sistemaespanol@gmail.com">Sistemaespanol@gmail.com</a></li>
+        <li><span data-lang="en">Where</span><span data-lang="es">Dónde</span> <span>McAllen, Texas <span data-lang="en">(classes also online)</span><span data-lang="es">(clases también en línea)</span></span></li>
+      </ul>
+    </div>
 
     <form id="request-form" novalidate>
       <div class="row">
@@ -339,33 +267,29 @@
           <option>Either / Cualquiera</option>
         </select></label>
       <label><span><span data-lang="en">Anything else we should know?</span><span data-lang="es">¿Algo más que debamos saber?</span></span><textarea name="message" rows="4"></textarea></label>
-      <button class="btn" type="submit"><span data-lang="en">Send request</span><span data-lang="es">Enviar solicitud</span></button>
+      <button class="btn send" type="submit"><span data-lang="en">Send request</span><span data-lang="es">Enviar solicitud</span></button>
       <div class="ok" id="form-sent" role="status"><span data-lang="en">Thank you! We got your request and will reply soon.</span><span data-lang="es">¡Gracias! Recibimos su solicitud y le responderemos pronto.</span></div>
       <div class="ok" id="form-ok" role="status"><span data-lang="en">Thank you! Your message is ready to send. We will reply soon.</span><span data-lang="es">¡Gracias! Su mensaje está listo para enviarse. Le responderemos pronto.</span></div>
     </form>
-
-    <div class="contact">
-      <div><strong><span data-lang="en">Phone:</span><span data-lang="es">Teléfono:</span></strong> <a href="tel:+19567398492">(956) 739-8492</a></div>
-      <div><strong>Email:</strong> <a href="mailto:Sistemaespanol@gmail.com">Sistemaespanol@gmail.com</a></div>
-      <div><strong><span data-lang="en">Location:</span><span data-lang="es">Ubicación:</span></strong> McAllen, Texas <span data-lang="en">(classes also online)</span><span data-lang="es">(clases también en línea)</span></div>
-    </div>
-    <div class="social">
-      <a class="btn alt small" href="https://www.tiktok.com/@sistemadeespanol" target="_blank" rel="noopener">TikTok @sistemadeespanol</a>
-      <a class="btn alt small" href="https://www.instagram.com/sistemaespanolr.elizondo/" target="_blank" rel="noopener">Instagram @sistemaespanolr.elizondo</a>
-    </div>
   </div>
 </section>
 </main>
 
-<div class="stripe"></div>
-<footer>
-  <div class="wrap">
-    <p style="margin:0 0 .4em"><strong>Sistema de Español R. Elizondo</strong> · McAllen, TX</p>
-    <p style="margin:0">© <span id="yr">2026</span> Sistemaespanolrelizondo, LLC</p>
+<footer class="foot">
+  <div class="container">
+    <p class="foot-name" aria-hidden="true"><span class="w1"><span>S</span><span>i</span><span>s</span><span>t</span><span>e</span><span>m</span><span>a</span></span> de Español</p>
+    <ul class="foot-links">
+      <li><a href="tel:+19567398492">(956) 739-8492</a></li>
+      <li><a href="mailto:Sistemaespanol@gmail.com">Sistemaespanol@gmail.com</a></li>
+      <li><a href="https://www.instagram.com/sistemaespanolr.elizondo/" target="_blank" rel="noopener">Instagram @sistemaespanolr.elizondo</a></li>
+      <li><a href="https://www.tiktok.com/@sistemadeespanol" target="_blank" rel="noopener">TikTok @sistemadeespanol</a></li>
+    </ul>
+    <p class="foot-small">Sistema de Español R. Elizondo, McAllen, TX. © <span id="yr">2026</span> Sistemaespanolrelizondo, LLC</p>
   </div>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.32/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/atropos@2.0.2/atropos.min.js"></script>
 <script>
 (function(){
   // ================= Settings the site owner can fill in =================
@@ -385,8 +309,10 @@
   // ================= Language switch =================
   var root = document.documentElement;
   var langBtns = document.querySelectorAll("[data-setlang]");
+  var TITLES = { en: document.title, es: "Sistema de Español R. Elizondo | Clases de español, inglés y matemáticas en McAllen, TX" };
   function setLang(l){
     root.setAttribute("lang", l);
+    document.title = TITLES[l];
     langBtns.forEach(function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-setlang")===l)); });
     try{ localStorage.setItem("lang", l); }catch(e){}
   }
@@ -410,11 +336,13 @@
     menu.classList.toggle("open", open);
     menuBtn.setAttribute("aria-expanded", String(open));
     document.body.classList.toggle("menu-open", open);
+    document.querySelectorAll("main, .topbar, .foot, .skip").forEach(function(el){ el.inert = open; });
     if(lenis){ open ? lenis.stop() : lenis.start(); }
     if(open){ var first = menu.querySelector("a"); if(first) first.focus(); }
   }
   menuBtn.addEventListener("click", function(){ setMenu(menuBtn.getAttribute("aria-expanded")!=="true"); });
   menu.querySelectorAll("a").forEach(function(a){ a.addEventListener("click", function(){ setMenu(false); }); });
+  document.querySelector(".book").addEventListener("click", function(){ if(menu.classList.contains("open")) setMenu(false); });
   document.addEventListener("keydown", function(e){
     if(e.key==="Escape" && menu.classList.contains("open")){ setMenu(false); menuBtn.focus(); }
   });
@@ -424,10 +352,20 @@
     var slides = document.querySelectorAll(".slide"), ctl = document.querySelector(".slide-ctl");
     if(slides.length < 2 || !ctl) return;
     ctl.hidden = false;
-    var dots = ctl.querySelectorAll(".dot"), pauseBtn = ctl.querySelector(".pause");
+    var pauseBtn = ctl.querySelector(".pause");
     var iPause = pauseBtn.querySelector(".i-pause"), iPlay = pauseBtn.querySelector(".i-play");
-    // phones lead with the tall flashcards photo, wider screens with the notebook
-    var cur = window.matchMedia("(max-width: 40rem)").matches ? 1 : 0, timer = null;
+    // one dot per photo, made here so adding a photo needs no other change
+    slides.forEach(function(s, k){
+      var d = bi("button", "Photo " + (k+1), "Foto " + (k+1));
+      d.type = "button"; d.className = "dot";
+      d.innerHTML = '<span class="visually-hidden">' + d.innerHTML + '</span>';
+      ctl.appendChild(d);
+    });
+    var dots = ctl.querySelectorAll(".dot");
+    // phones lead with the photo marked data-phone-first, wider screens with the first photo
+    var phoneFirst = 0;
+    slides.forEach(function(s, k){ if(s.hasAttribute("data-phone-first")) phoneFirst = k; });
+    var cur = window.matchMedia("(max-width: 40rem)").matches ? phoneFirst : 0, timer = null;
     var playing = !reduceMotion.matches;
     function show(i){
       cur = (i + slides.length) % slides.length;
@@ -446,6 +384,71 @@
     document.addEventListener("visibilitychange", function(){ if(document.hidden) clearInterval(timer); else if(playing) setPlaying(true); });
     show(cur); setPlaying(playing);
   })();
+
+  // ================= Photos that may not exist yet (Rosa's portrait) =================
+  // If the file is missing, the image is removed and the dashed placeholder shows instead.
+  document.querySelectorAll("img[data-optional]").forEach(function(img){
+    function gone(){ img.remove(); }
+    if(img.complete && img.naturalWidth === 0) gone(); else img.addEventListener("error", gone);
+  });
+
+  // ================= Small movements, all off when the visitor asks for less motion =================
+  var lively = !reduceMotion.matches;
+
+  // things slide up as they come into view
+  var reveals = document.querySelectorAll(".reveal, .tile, .prow, .five, .collage li");
+  if(lively && "IntersectionObserver" in window){
+    root.classList.add("motion");
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, { rootMargin: "0px 0px 12% 0px" });
+    reveals.forEach(function(el){ io.observe(el); });
+    window.__watchReveal = function(el){ io.observe(el); };
+  }
+
+  // the letters of "Sistema" hop when tapped or hovered
+  document.querySelectorAll(".w1 span").forEach(function(s){
+    function hop(){ if(!lively) return; s.classList.remove("hop"); void s.offsetWidth; s.classList.add("hop"); }
+    s.addEventListener("mouseenter", hop); s.addEventListener("click", hop);
+  });
+
+  // the schedule button gives one little wiggle after the first screen scrolls away
+  var book = document.querySelector(".book"), hero = document.getElementById("top");
+  if(lively && book && hero && "IntersectionObserver" in window){
+    var nudged = false;
+    new IntersectionObserver(function(entries){
+      if(!nudged && !entries[0].isIntersecting){ nudged = true; book.classList.add("nudge"); }
+    }).observe(hero);
+  }
+
+  // class photos tilt toward the pointer (Atropos), on computers with a mouse only
+  var fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  document.querySelectorAll(".collage li").forEach(function(li){
+    if(!(lively && fine && window.Atropos)) return;
+    var img = li.querySelector("img"); if(!img) return;
+    var a = document.createElement("div"); a.className = "atropos";
+    a.innerHTML = '<div class="atropos-scale"><div class="atropos-rotate"><div class="atropos-inner"></div></div></div>';
+    a.querySelector(".atropos-inner").appendChild(img);
+    li.appendChild(a);
+    window.Atropos({ el: a, activeOffset: 30, shadowScale: 0.9, rotateXMax: 10, rotateYMax: 10 });
+  });
+
+  // a burst of the logo's colours when a class request is sent
+  function confetti(from){
+    if(!lively) return;
+    var r = from.getBoundingClientRect(), cols = ["red","orange","yellow","green","blue","pink","purple"];
+    for(var i = 0; i < 28; i++){
+      var c = document.createElement("i"); c.className = "confetti";
+      c.style.setProperty("--x", (r.left + r.width/2) + "px");
+      c.style.setProperty("--y", (r.top + r.height/2) + "px");
+      c.style.setProperty("--dx", (Math.random()*320 - 160).toFixed(0) + "px");
+      c.style.setProperty("--dy", (-80 - Math.random()*220).toFixed(0) + "px");
+      c.style.setProperty("--r", (Math.random()*720 - 360).toFixed(0) + "deg");
+      c.style.background = "var(--color-logo-" + cols[i % 7] + ")";
+      document.body.appendChild(c);
+      setTimeout(function(el){ el.remove(); }.bind(null, c), 1400);
+    }
+  }
 
   // ================= Reviews =================
   var link=document.getElementById("review-link");
@@ -512,8 +515,9 @@
       d.appendChild(w);
       if(r.what){ var t=bi("div",classesEN(r.what),r.what); t.className="what"; d.appendChild(t); }
       list.appendChild(d);
+      if(window.__watchReveal) window.__watchReveal(d);
     });
-    document.getElementById("review-empty").style.display="none";
+    document.getElementById("review-empty").hidden=true;
     var actions=document.createElement("div"); actions.className="review-actions";
     if(items.length>FIRST_SHOWN){
       var all=bi("button","See all "+items.length+" reviews","Ver las "+items.length+" reseñas");
@@ -528,9 +532,13 @@
     }
     list.parentNode.appendChild(actions);
   }
+  var loading=document.getElementById("review-loading");
+  function noReviews(){ loading.hidden=true; document.getElementById("review-empty").hidden=false; }
+  if(!REVIEWS_CSV_URL) noReviews();
   if(REVIEWS_CSV_URL){
-    fetch(REVIEWS_CSV_URL).then(function(r){ return r.text(); }).then(function(t){
-      var rows=parseCSV(t); if(rows.length<2) return;
+    fetch(REVIEWS_CSV_URL).then(function(r){ if(!r.ok) throw new Error(r.status); return r.text(); }).then(function(t){
+      loading.hidden=true;
+      var rows=parseCSV(t); if(rows.length<2){ noReviews(); return; }
       var head=rows[0];
       var iName=findCol(head,["nombre","name"],0), iCls=findCol(head,["clase","class"],1),
           iRate=findCol(head,["calificaci","rating"],2), iText=findCol(head,["comentario","review"],3);
@@ -538,12 +546,14 @@
         return { name:(r[iName]||"").trim(), what:(r[iCls]||"").trim(),
                  stars:parseInt(r[iRate],10)||5, text:(r[iText]||"").trim() };
       }).filter(function(x){ return x.text || x.name; });   // same order as the sheet's rows; skip fully blank rows
-      showReviews(items);
-    }).catch(function(){ /* keep the empty-state message */ });
+      if(items.length) showReviews(items); else noReviews();
+    }).catch(function(){ loading.hidden=true; document.getElementById("review-error").hidden=false; });
   }
 
   // ================= Request form =================
   var form=document.getElementById("request-form");
+  form.addEventListener("focusin", function(e){ if(e.target.matches("input, select, textarea")) document.body.classList.add("typing"); });
+  form.addEventListener("focusout", function(){ document.body.classList.remove("typing"); });
   var okMail=document.getElementById("form-ok"), okSent=document.getElementById("form-sent");
   form.addEventListener("submit", function(e){
     e.preventDefault();
@@ -555,7 +565,7 @@
       Object.keys(f).forEach(function(k){ if(f[k]) params.append(f[k], d.get(k)||""); });
       var btn=form.querySelector("button[type=submit]"); btn.disabled=true;
       fetch(REQUEST_FORM.action,{method:"POST",mode:"no-cors",body:params})
-        .then(function(){ okSent.style.display="block"; okMail.style.display="none"; form.reset(); })
+        .then(function(){ okSent.style.display="block"; okMail.style.display="none"; form.reset(); confetti(btn); })
         .catch(function(){ okMail.style.display="block"; })
         .then(function(){ btn.disabled=false; });
     } else {
@@ -563,6 +573,7 @@
         "Subject: "+d.get("subject"),"Format: "+d.get("mode"),"","Notes: "+(d.get("message")||"")].join("\n");
       window.location.href="mailto:"+EMAIL+"?subject="+encodeURIComponent("Class request: "+d.get("subject"))+"&body="+encodeURIComponent(body);
       okMail.style.display="block";
+      confetti(form.querySelector("button[type=submit]"));
     }
   });
 })();
