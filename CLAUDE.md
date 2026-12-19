@@ -54,10 +54,13 @@ Finished in the draft:
 - "Leave a review" button linked to the review Google Form.
 - Reviews (done 2026-12-18): the review form's responses sheet has an `Aprobadas` tab, published to the web as CSV (only that tab), and `REVIEWS_CSV_URL` points to it. The site shows its rows in order: first 6, then "See all". A row with a rating and no comment shows as stars only. Approving a review means copying its row from "Form Responses 1" into `Aprobadas`; no code change. Keep reviews in the writer's own words. The original always shows first; since 2026-12-18 a button shows a Google translation (columns P to R of `Aprobadas` hold formulas that detect the language and translate). Reviews show the class, and the role, grade and result once the review form asks for them (columns G to I of `Aprobadas` have headers waiting), never the reviewer's name. The numbers above the reviews (average rating, count, subjects) are worked out from the approved rows, nothing typed in.
 
+- Class requests (done 2026-12-18): the site posts to the "Class-Request" Google Form (`REQUEST_FORM` in the settings block). Its answer choices must match the site's <option> text word for word; when a subject is added, add it to both. If the Google Form cannot be reached, the site falls back to the visitor's email app.
+- Rosa's photo is `img/rosa.jpg` (800 by 1000).
+- Review form (2026-12-18) also asks student or parent, grade or level, result, and a website-permission checkbox. In the sheet those land in columns G, H, I and J of both tabs. Only approve reviews that ticked the permission box.
+- Answers from the teacher (2026-12-18): she replies to requests by text, missed classes can be made up, parents can get an update after each class on request, and every CLEP and credit by exam student has passed. Still unknown: how the CLEP and credit by exam courses run (group or one-on-one, number of classes).
+
 Not finished (see the settings block near the top of the `<script>` in `index.html`):
 
-- `REQUEST_FORM` is empty. It needs a Google Form `formResponse` address and the `entry.` IDs for each field. Until then the form falls back to opening the visitor's email app, which does not meet requirement 4.
-- No photo of Rosa in the About section yet. There is an HTML comment marking the spot.
 - No custom domain yet. See the hosting plan below.
 
 Ask Melissa for the Google Form and Sheet details. Do not invent them.

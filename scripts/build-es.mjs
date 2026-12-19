@@ -33,6 +33,7 @@ const ATTR = {
   "A student writing in Spanish in a notebook": "Una estudiante escribiendo en español en su cuaderno",
   "A whiteboard with a division problem and a fact family worked out in marker": "Un pizarrón blanco con un problema de división y una familia de operaciones resueltos con marcador",
   "A young student pointing at Spanish vocabulary flashcards": "Un niño señalando tarjetas de vocabulario en español",
+  "Rosa I. Elizondo, teacher and director": "Rosa I. Elizondo, maestra y directora",
   "Main": "Principal",
   "Photos from our classes": "Fotos de nuestras clases",
   "carousel": "carrusel",
