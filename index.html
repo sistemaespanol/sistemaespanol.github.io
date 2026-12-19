@@ -30,9 +30,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
-<!-- The first photo loads early: class-writing.jpg on computers, spelling-board.jpg on phones. Change these two names if you change the first slide or data-phone-first. -->
-<link rel="preload" as="image" href="img/class-writing.jpg" media="(min-width: 40.01rem)">
-<link rel="preload" as="image" href="img/spelling-board.jpg" media="(max-width: 40rem)">
+<!-- The first photo loads early: rosa-class.jpg on computers, markers.jpg on phones. Change these two names if you change the first slide or data-phone-first. -->
+<link rel="preload" as="image" href="img/rosa-class.jpg" media="(min-width: 40.01rem)">
+<link rel="preload" as="image" href="img/markers.jpg" media="(max-width: 40rem)">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.32/dist/lenis.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/atropos@2.0.2/atropos.min.css" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="css/site.css">
@@ -329,10 +329,10 @@
     <!-- SLIDESHOW PHOTOS: one <figure> per photo, shown in this order. Copy a line to add a photo, delete a line to remove one.
          data-focus="top", "center" or "bottom" picks which part of the photo stays in view when it gets cropped.
          data-phone-first marks the photo that phones show first (a tall photo looks best there). -->
-    <figure class="slide on"><img src="img/class-writing.jpg" alt="Two young students writing in their Spanish workbooks" width="1400" height="1050" fetchpriority="high" data-focus="center"></figure>
-    <figure class="slide" data-phone-first><img src="img/spelling-board.jpg" alt="A young student spelling a Spanish word on a whiteboard" width="1000" height="1333" data-focus="top"></figure>
-    <figure class="slide"><img src="img/group-class.jpg" alt="High school students working on Spanish at their desks with a tutor" width="1400" height="1050" loading="lazy" data-focus="center"></figure>
-    <figure class="slide"><img src="img/letter-cards.jpg" alt="A student spelling el vestido with letter cards" width="1000" height="1333" loading="lazy" data-focus="center"></figure>
+    <figure class="slide on"><img src="img/rosa-class.jpg" alt="Rosa with two of her students during a class, all smiling" width="1600" height="900" fetchpriority="high" data-focus="center"></figure>
+    <figure class="slide" data-phone-first><img src="img/markers.jpg" alt="A young student writing with colored markers" width="1200" height="1600" data-focus="top"></figure>
+    <figure class="slide"><img src="img/reading-arturo.jpg" alt="A young student reading an Arthur book in Spanish" width="1600" height="1200" loading="lazy" data-focus="center"></figure>
+    <figure class="slide"><img src="img/tablet-lesson.jpg" alt="A student waving next to her tablet and math workbook during a lesson" width="1600" height="1200" loading="lazy" data-focus="center"></figure>
     <div class="slide-ctl" hidden>
       <button type="button" class="pause" aria-pressed="false"><svg viewBox="0 0 14 14" aria-hidden="true"><path class="i-pause" d="M2 1h3.5v12H2zM8.5 1H12v12H8.5z"/><path class="i-play" d="M3 1l10 6-10 6z" style="display:none"/></svg><span class="visually-hidden"><span data-lang="en">Pause the photos</span><span data-lang="es">Pausar las fotos</span></span></button>
     </div>

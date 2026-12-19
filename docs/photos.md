@@ -4,7 +4,7 @@ All photos live in the `img` folder. The site has three places that show photos:
 
 | Where on the page | Files it uses now | Where to change it in `index.html` |
 |---|---|---|
-| The slideshow at the very top | `class-writing.jpg`, `spelling-board.jpg`, `group-class.jpg`, `letter-cards.jpg` | Search for `SLIDESHOW PHOTOS` |
+| The slideshow at the very top | `rosa-class.jpg`, `markers.jpg`, `reading-arturo.jpg`, `tablet-lesson.jpg` | Search for `SLIDESHOW PHOTOS` |
 | "In our classes" | 8 photos, `syllables.jpg` to `word-search.jpg` | Search for `CLASS PHOTOS` |
 | "About Rosa" | `rosa.jpg` | Search for `PHOTO OF ROSA` |
 
@@ -12,13 +12,13 @@ All photos live in the `img` folder. The site has three places that show photos:
 
 Give the new photo the same file name as the old one and replace the old file in `img`. Nothing else needs to change.
 
-The name has to match exactly, capital letters included: `Group-Class.JPG` is not the same as `group-class.jpg`.
+The name has to match exactly, capital letters included: `Reading-Arturo.JPG` is not the same as `reading-arturo.jpg`.
 
 You can do this without any code, straight on GitHub:
 
 1. Go to https://github.com/sistemaespanol/sistemaespanol.github.io and open the `img` folder.
 2. Click **Add file**, then **Upload files**.
-3. Drag in the photo, named exactly like the one it replaces (for example `group-class.jpg`).
+3. Drag in the photo, named exactly like the one it replaces (for example `reading-arturo.jpg`).
 4. Click **Commit changes**. The live site updates in a minute or two. If you still see the old photo after that, refresh the page (on a computer, Ctrl+Shift+R).
 
 If you work on the computer copy instead, replace the file in `img`, then commit and push as usual.
@@ -36,7 +36,7 @@ In `index.html`, each photo is one line. Open `index.html` in any text editor (N
 For example, this is one slideshow line:
 
 ```html
-<figure class="slide"><img src="img/letter-cards.jpg" alt="A student spelling el vestido with letter cards" width="1000" height="1333" loading="lazy" data-focus="center"></figure>
+<figure class="slide"><img src="img/tablet-lesson.jpg" alt="A student waving next to her tablet and math workbook during a lesson" width="1600" height="1200" loading="lazy" data-focus="center"></figure>
 ```
 
 A new photo pasted below it might be:
@@ -62,13 +62,13 @@ Photos are cropped to fit their space. Add `data-focus` to the `<img>` to choose
 - `data-focus="bottom"` keeps the bottom
 - `data-focus="left"` or `data-focus="right"` for wide photos
 
-Example: `<img src="img/group-class.jpg" alt="..." data-focus="bottom">`
+Example: `<img src="img/reading-arturo.jpg" alt="..." data-focus="bottom">`
 
 ## Which photo phones see first
 
 Phones are tall, so the slideshow starts with a tall photo there. That photo has `data-phone-first` on its `<figure>`. Move `data-phone-first` to another line to change which one phones see first.
 
-Near the top of `index.html` two `<link rel="preload">` lines name the first photo for computers (`class-writing.jpg`) and for phones (`spelling-board.jpg`), so they load a little sooner. If you change the first slide or move `data-phone-first`, change those two names too. If you forget, nothing breaks; the page is just a little slower. Also leave `loading="lazy"` off the phone-first photo.
+Near the top of `index.html` two `<link rel="preload">` lines name the first photo for computers (`rosa-class.jpg`) and for phones (`markers.jpg`), so they load a little sooner. If you change the first slide or move `data-phone-first`, change those two names too. If you forget, nothing breaks; the page is just a little slower. Also leave `loading="lazy"` off the phone-first photo.
 
 ## Photo tips
 

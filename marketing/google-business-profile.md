@@ -112,7 +112,7 @@ If a family asks the cost, the answer is that they can ask us. Prices aren't pos
 Google takes JPG or PNG. Clear, bright photos work better than many blurry ones.
 
 - [ ] **Logo:** `img/logo.png`
-- [ ] **Cover photo:** a wide class photo, like the group class photo (`img/group-class.jpg`).
+- [ ] **Cover photo:** a wide class photo, like the photo of Rosa with two students (`img/rosa-class.jpg`).
 - [ ] **Outside:** the building and the Suite 103J door, so people can find it the first time.
 - [ ] **Inside:** the classroom, tables and whiteboard, with no students in it.
 - [ ] **Teacher:** a friendly headshot of Rosa.

@@ -76,7 +76,7 @@ body.menu-open { overflow: hidden; }
 
 /* ---------- the first screen ---------- */
 .hero { position: relative; padding: 0 0 var(--space-2xl); }
-.slides { position: relative; z-index: var(--z-raised); height: clamp(320px, 50vh, 470px); border-radius: 0 0 var(--radius-panel) var(--radius-panel); overflow: hidden; background: var(--color-paper-3); }
+.slides { position: relative; z-index: var(--z-raised); height: clamp(460px, 72vh, 820px); border-radius: 0 0 var(--radius-panel) var(--radius-panel); overflow: hidden; background: var(--color-paper-3); }
 .slide { position: absolute; inset: 0; margin: 0; transition: opacity var(--dur-slide) var(--ease-in-out); }
 html:not(.js) .slide:not(:first-of-type) { display: none; }
 .js .slide:not(.on) { opacity: 0; }
@@ -384,7 +384,7 @@ input:user-invalid { border-color: var(--color-error); }
   .dock { top: auto; bottom: var(--space-sm); left: var(--space-sm); right: var(--space-sm); }
   .book { flex: 1; justify-content: center; min-height: 56px; font-size: var(--text-lg); }
   .menu-btn { width: 56px; height: 56px; flex: 0 0 auto; }
-  .slides { height: 46svh; border-radius: 0 0 40px 40px; }
+  .slides { height: 66svh; border-radius: 0 0 40px 40px; }
   .slide-ctl { right: var(--space-sm); bottom: var(--space-sm); }
   .slide-ctl .dot { display: none; }
   .mark { margin-top: calc(var(--text-mark) * -0.62); }
