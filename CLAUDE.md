@@ -42,10 +42,10 @@ Finished in the draft:
 - Language switch that remembers the choice.
 - Look based on the rainbow colors in the logo (Fredoka and Nunito fonts).
 - "Leave a review" button linked to the review Google Form.
+- Reviews (done 2026-12-18): the review form's responses sheet has an `Aprobadas` tab, published to the web as CSV (only that tab), and `REVIEWS_CSV_URL` points to it. The site shows its rows in order: first 6, then "See all". A row with a rating and no comment shows as stars only. Approving a review means copying its row from "Form Responses 1" into `Aprobadas`; no code change. Keep reviews in the writer's own words, untranslated.
 
 Not finished (see the settings block near the top of the `<script>` in `index.html`):
 
-- `REVIEWS_CSV_URL` is empty. It needs the link to a published Google Sheet tab of approved reviews. Until then the reviews section shows a "reviews are on the way" message.
 - `REQUEST_FORM` is empty. It needs a Google Form `formResponse` address and the `entry.` IDs for each field. Until then the form falls back to opening the visitor's email app, which does not meet requirement 4.
 - No photo of Rosa in the About section yet. There is an HTML comment marking the spot.
 - No custom domain yet. See the hosting plan below.
