@@ -48,8 +48,7 @@ Not finished (see the settings block near the top of the `<script>` in `index.ht
 - `REVIEWS_CSV_URL` is empty. It needs the link to a published Google Sheet tab of approved reviews. Until then the reviews section shows a "reviews are on the way" message.
 - `REQUEST_FORM` is empty. It needs a Google Form `formResponse` address and the `entry.` IDs for each field. Until then the form falls back to opening the visitor's email app, which does not meet requirement 4.
 - No photo of Rosa in the About section yet. There is an HTML comment marking the spot.
-- The `<meta name="claude:search">` tag was only for the Claude draft. Remove it.
-- Not on GitHub yet, and no custom domain yet. See the hosting plan below.
+- No custom domain yet. See the hosting plan below.
 
 Ask Melissa for the Google Form and Sheet details. Do not invent them.
 
@@ -59,11 +58,11 @@ Ask Melissa for the Google Form and Sheet details. Do not invent them.
 - All code lives in one GitHub repo. That repo is the single real copy. Two devices will each keep their own copy and pull and push on their own.
 - Start of every session: pull the latest. End of every session: commit and push. Do not leave unpushed work on a device.
 - The site is published with GitHub Pages from that repo. On a free GitHub account that means the repo is public.
-- First-time setup still to do, in this order:
-  1. Check that git is installed and that this computer is signed in to GitHub. Ask Melissa which GitHub account should own the repo. The owner account is the one that hosts the site.
-  2. Create the repo and push this folder to it.
-  3. Turn on Pages in the repo settings and confirm the site loads at its `github.io` address.
-  4. On the second device, clone the repo.
+- Done on 2026-12-18: the repo is https://github.com/sistemaespanol/sistemaespanol.github.io (public, owned by the `sistemaespanol` account), and Pages serves it from `main` at https://sistemaespanol.github.io/.
+- Commits use the repo-local identity "Sistema de Español R. Elizondo" with the GitHub noreply email `370916392+sistemaespanol@users.noreply.github.com`. Set the same on any new clone (`git config user.name` / `user.email`, without `--global`) so no personal name or email goes into the public history.
+- `docs/reel-caption-screenshot.png` is kept out of the repo on purpose (it shows Melissa's Instagram profile). It is in `.gitignore`.
+- Parents agreed to the student photos being public (confirmed by Melissa on 2026-12-18).
+- Still to do: on the second device, clone the repo and set the identity above.
 - A custom domain is planned but not bought yet. When Melissa has one: add it in the repo's Pages settings first, then add the DNS records GitHub lists at the registrar, then turn on "Enforce HTTPS". Buying the domain and logging in to the registrar are Melissa's steps. Relative paths like `img/logo.png` already work on both the `github.io` address and a custom domain, so keep paths relative.
 
 ## Design direction
