@@ -101,11 +101,17 @@
   .reviews .empty{background:#fff;border:2px dashed var(--line);border-radius:16px;padding:22px;text-align:center}
   .review{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
   .stars{color:#e8a400;letter-spacing:2px;font-size:1.1rem}
-  .review p{margin:.4em 0 .6em}
-  .review .who{font-weight:700}
+  .review{display:flex;flex-direction:column}
+  .review p{margin:.4em 0 .6em;white-space:pre-line}
+  .review p.clamp{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
+  .review .more{align-self:flex-start;border:0;background:none;padding:0 0 .6em;color:var(--purple);font:700 .95rem Nunito,sans-serif;cursor:pointer;text-decoration:underline}
+  .review .who{font-weight:700;margin-top:auto}
   .review .what{color:var(--soft);font-size:.9rem}
   #review-list{margin-bottom:18px}
   #review-list:empty{display:none}
+  .review.extra{display:none}
+  #review-list.all .review.extra{display:flex}
+  .review-actions{display:flex;flex-wrap:wrap;gap:10px}
 
   form{display:grid;gap:14px;margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
   label{font-weight:700;display:grid;gap:6px;font-size:.95rem}
@@ -352,7 +358,8 @@
   // ================= Settings the site owner can fill in =================
   var REVIEW_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSfhZ6OzxxIzxnv_nYnUoCnJ3O4J_YY3rhU0ey6ttMHzfmKvqw/viewform";
 
-  // Approved reviews come from a published Google Sheet tab (CSV link). Leave "" until it is set up.
+  // Approved reviews come from the "Aprobadas" tab of the reviews Google Sheet, published to the web as CSV.
+  // Reviews show in the same order as the rows in that tab. Leave "" until it is set up.
   var REVIEWS_CSV_URL = "";
 
   // Class requests: a Google Form that receives them. Leave action "" to use the email fallback.
@@ -405,30 +412,57 @@
     }
     return fallback;
   }
+  // Text in both languages, shown by the language switch
+  function bi(tag, en, es){
+    var el=document.createElement(tag);
+    el.innerHTML='<span data-lang="en"></span><span data-lang="es"></span>';
+    el.firstChild.textContent=en; el.lastChild.textContent=es;
+    return el;
+  }
+  // Class names from the review form, in English for the English page
+  var CLASS_EN={"español":"Spanish","matemáticas":"Math","inglés":"English","otra":"Other"};
+  function classesEN(s){
+    return s.split(",").map(function(x){ x=x.trim(); return CLASS_EN[x.toLowerCase()]||x; }).join(", ");
+  }
+  var FIRST_SHOWN=6;   // more reviews appear after "See all reviews"
   function showReviews(items){
     if(!items.length) return;
     var list=document.getElementById("review-list");
     list.className="grid";
     list.innerHTML="";
-    items.forEach(function(r){
-      var d=document.createElement("div"); d.className="review";
+    items.forEach(function(r, i){
+      var d=document.createElement("div"); d.className="review"+(i>=FIRST_SHOWN?" extra":"");
       var st=document.createElement("div"); st.className="stars";
       var n=Math.max(1,Math.min(5,r.stars||5));
       st.textContent="★★★★★".slice(0,n); st.setAttribute("aria-label",n+" / 5");
       var p=document.createElement("p"); p.textContent=r.text;
-      var w=document.createElement("div"); w.className="who"; w.textContent=r.name||"";
-      d.appendChild(st); d.appendChild(p); d.appendChild(w);
-      if(r.what){ var t=document.createElement("div"); t.className="what"; t.textContent=r.what; d.appendChild(t); }
+      d.appendChild(st); d.appendChild(p);
+      if(r.text.length>280){
+        p.className="clamp";
+        var more=bi("button","Read more","Leer más"); more.type="button"; more.className="more";
+        more.onclick=function(){ p.className=""; more.remove(); };
+        d.appendChild(more);
+      }
+      var w=r.name ? document.createElement("div") : bi("div","A parent or student","Un padre de familia o estudiante");
+      w.className="who"; if(r.name) w.textContent=r.name;
+      d.appendChild(w);
+      if(r.what){ var t=bi("div",classesEN(r.what),r.what); t.className="what"; d.appendChild(t); }
       list.appendChild(d);
     });
     document.getElementById("review-empty").style.display="none";
-    if(REVIEW_FORM_URL){
-      var again=document.createElement("p");
-      again.innerHTML='<a class="btn alt small" target="_blank" rel="noopener"></a>';
-      var a=again.firstChild; a.href=REVIEW_FORM_URL;
-      a.innerHTML='<span data-lang="en">Leave a review</span><span data-lang="es">Dejar una reseña</span>';
-      list.parentNode.appendChild(again);
+    var actions=document.createElement("div"); actions.className="review-actions";
+    if(items.length>FIRST_SHOWN){
+      var all=bi("button","See all "+items.length+" reviews","Ver las "+items.length+" reseñas");
+      all.type="button"; all.className="btn small";
+      all.onclick=function(){ list.className="grid all"; all.remove(); };
+      actions.appendChild(all);
     }
+    if(REVIEW_FORM_URL){
+      var a=bi("a","Leave a review","Dejar una reseña");
+      a.className="btn alt small"; a.href=REVIEW_FORM_URL; a.target="_blank"; a.rel="noopener";
+      actions.appendChild(a);
+    }
+    list.parentNode.appendChild(actions);
   }
   if(REVIEWS_CSV_URL){
     fetch(REVIEWS_CSV_URL).then(function(r){ return r.text(); }).then(function(t){
@@ -439,7 +473,7 @@
       var items=rows.slice(1).map(function(r){
         return { name:(r[iName]||"").trim(), what:(r[iCls]||"").trim(),
                  stars:parseInt(r[iRate],10)||5, text:(r[iText]||"").trim() };
-      }).filter(function(x){ return x.text; }).reverse().slice(0,9);
+      }).filter(function(x){ return x.text; });   // same order as the sheet's rows
       showReviews(items);
     }).catch(function(){ /* keep the empty-state message */ });
   }
