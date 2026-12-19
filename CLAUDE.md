@@ -7,7 +7,11 @@ Handoff from a Claude chat on 2026-12-18. Melissa Elizondo is building this site
 - `index.html` is the site: all the content and the JavaScript. Treat it as the source of truth for content.
 - `css/` holds the look: `tokens.css` (colours, fonts, sizes), `base.css` (Hallmark base rules), `site.css` (everything else, including the small movements).
 - `docs/photos.md` explains how to swap, add or remove photos. Keep it current when photo markup changes.
-- `img/` holds the logo and four class photos the draft uses.
+- `img/` holds the logo (plus `logo-small.png` for the header), the class photos, the share pictures for links (`share.jpg`, `share-es.jpg`) and the icons.
+- `es/index.html` is the Spanish page, made from `index.html` by `scripts/build-es.mjs`. Never edit it by hand. **After every change to `index.html`, run `node scripts/build-es.mjs`** (Node is installed at C:\Program Files\nodejs). The script also rebuilds the FAQ search data in both pages from the FAQ section, and holds the Spanish photo descriptions and the Spanish page title and description.
+- `robots.txt`, `sitemap.xml` and `404.html` are for search engines and broken links. `_config.yml` keeps the notes folders off the public site.
+- `LINKS.md` has the tracked links for each profile and print piece. `marketing/` holds the marketing kit (Google Business Profile steps, listings, posts, print text, research) and `marketing/print/` the flyer, referral card and QR codes.
+- When a custom domain is bought, replace `https://sistemaespanol.github.io/` in `index.html` (head), `scripts/build-es.mjs`, `robots.txt`, `sitemap.xml` and `LINKS.md`, then rebuild the Spanish page and the QR codes.
 - `docs/reel-notes.md` is the design advice Melissa wants applied (from an Instagram reel and the article behind it).
 - `docs/reel-caption-screenshot.png` is her screenshot of the reel's caption.
 
@@ -22,7 +26,9 @@ Handoff from a Claude chat on 2026-12-18. Melissa Elizondo is building this site
 - Email: Sistemaespanol@gmail.com
 - TikTok: https://www.tiktok.com/@sistemadeespanol
 - Instagram: https://www.instagram.com/sistemaespanolr.elizondo/
-- Prices, yearly fees, group size and the AP result are in `index.html`. Do not change any of them without asking Melissa.
+- Address: 711 W Nolana Ave, Suite 103J, McAllen, TX 78504. Hours: Monday to Friday 4 to 8 pm, Saturday 10 am to 1 pm. Reply promise: "We reply within one day."
+- Prices are not on the site (the teacher asked for that on 2026-12-18). Group size (4 at most, can start with one), class length (1 hour a week) and the AP result are in `index.html`, mostly in the FAQ. Do not change them without asking Melissa.
+- No referral discount or reward. No WhatsApp button unless Melissa says her mom agreed.
 - Until now the business has grown only by word of mouth. This is its first website. Social media promotion comes after the site is live.
 
 ## Requirements Melissa set
@@ -40,11 +46,12 @@ Handoff from a Claude chat on 2026-12-18. Melissa Elizondo is building this site
 
 Finished in the draft:
 
-- All sections: top section, classes, prices, results, about, photo gallery, reviews, request form, contact, footer.
-- Language switch that remembers the choice.
+- All sections: top section (headline "Math and Spanish tutoring in McAllen, TX" under the rainbow name), classes (math and Spanish first), results, about, photo gallery, reviews with numbers, questions (FAQ), request form with address and hours, footer.
+- Spanish page at `/es/` with its own address for Google, search tags, share pictures, icons, sitemap (local-search update, 2026-12-18).
+- Language switch: links between `/` and `/es/` and remembers the choice.
 - Redesign (2026-12-18, Hallmark custom route, modelled on the layout of a site Melissa likes, no flowers): the name huge in the logo's seven colours over a photo slideshow, a floating "Schedule a class" pill and round menu button that stay on screen, colour panels with round tops. Fonts: League Spartan and Nunito. Lenis smooth scrolling, Atropos tilt on the class photos (mouse only), small movements that all switch off under reduced motion.
 - "Leave a review" button linked to the review Google Form.
-- Reviews (done 2026-12-18): the review form's responses sheet has an `Aprobadas` tab, published to the web as CSV (only that tab), and `REVIEWS_CSV_URL` points to it. The site shows its rows in order: first 6, then "See all". A row with a rating and no comment shows as stars only. Approving a review means copying its row from "Form Responses 1" into `Aprobadas`; no code change. Keep reviews in the writer's own words, untranslated.
+- Reviews (done 2026-12-18): the review form's responses sheet has an `Aprobadas` tab, published to the web as CSV (only that tab), and `REVIEWS_CSV_URL` points to it. The site shows its rows in order: first 6, then "See all". A row with a rating and no comment shows as stars only. Approving a review means copying its row from "Form Responses 1" into `Aprobadas`; no code change. Keep reviews in the writer's own words. The original always shows first; since 2026-12-18 a button shows a Google translation (columns P to R of `Aprobadas` hold formulas that detect the language and translate). Reviews show the class, and the role, grade and result once the review form asks for them (columns G to I of `Aprobadas` have headers waiting), never the reviewer's name. The numbers above the reviews (average rating, count, subjects) are worked out from the approved rows, nothing typed in.
 
 Not finished (see the settings block near the top of the `<script>` in `index.html`):
 

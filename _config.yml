@@ -1,0 +1,9 @@
+# GitHub Pages settings. These folders and notes are for editing the site, not for visitors.
+exclude:
+  - docs
+  - marketing
+  - scripts
+  - CLAUDE.md
+  - LINKS.md
+  - README.md
+  - skills-lock.json

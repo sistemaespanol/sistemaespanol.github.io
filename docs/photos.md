@@ -51,6 +51,8 @@ A new photo pasted below it might be:
 
 Change the `alt="..."` text too. It describes the photo for people using screen readers, and for Google.
 
+**After any change to `index.html`, ask Claude to run `node scripts/build-es.mjs`** (or run it yourself). It rebuilds the Spanish page at `es/index.html`. For a new photo, Claude adds the Spanish description to the list at the top of that script; the script prints any description that is still missing one.
+
 ## When the important part of a photo gets cut off
 
 Photos are cropped to fit their space. Add `data-focus` to the `<img>` to choose which part stays in view:
@@ -65,6 +67,8 @@ Example: `<img src="img/notebook.jpg" alt="..." data-focus="bottom">`
 ## Which photo phones see first
 
 Phones are tall, so the slideshow starts with a tall photo there. That photo has `data-phone-first` on its `<figure>`. Move `data-phone-first` to another line to change which one phones see first.
+
+Near the top of `index.html` two `<link rel="preload">` lines name the first photo for computers (`notebook.jpg`) and for phones (`flashcards.jpg`), so they load a little sooner. If you change the first slide or move `data-phone-first`, change those two names too. If you forget, nothing breaks; the page is just a little slower. Also leave `loading="lazy"` off the phone-first photo.
 
 ## Photo tips
 
