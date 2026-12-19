@@ -52,6 +52,5 @@ Before you post anything here, check the facts in "Things to confirm" at the bot
 
 ## Things to confirm with your mom before posting
 
-- How the CLEP and credit by exam courses run: group or one-on-one, how many classes, online or in person.
 - That UTRGV still accepts CLEP Spanish for its beginning Spanish courses, and the score it asks for. UTRGV's current catalog or its testing center can confirm this. The site does not state a score on purpose.
 - Results: every student she has prepared for CLEP or credit by exam has passed (confirmed December 2026). Use that line in posts: "Every student we have prepared for CLEP or credit by exam has passed."

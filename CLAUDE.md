@@ -57,7 +57,7 @@ Finished in the draft:
 - Class requests (done 2026-12-18): the site posts to the "Class-Request" Google Form (`REQUEST_FORM` in the settings block). Its answer choices must match the site's <option> text word for word; when a subject is added, add it to both. If the Google Form cannot be reached, the site falls back to the visitor's email app.
 - Rosa's photo is `img/rosa.jpg` (800 by 1000).
 - Review form (2026-12-18) also asks student or parent, grade or level, result, and a website-permission checkbox. In the sheet those land in columns G, H, I and J of both tabs. Only approve reviews that ticked the permission box.
-- Answers from the teacher (2026-12-18): she replies to requests by text, missed classes can be made up, parents can get an update after each class on request, and every CLEP and credit by exam student has passed. Still unknown: how the CLEP and credit by exam courses run (group or one-on-one, number of classes).
+- Answers from the teacher (2026-12-18): she replies to requests by text, missed classes can be made up, parents can get an update after each class on request, and every CLEP and credit by exam student has passed. The format of the CLEP and credit by exam courses (group or one-on-one, number of classes) is not on the site, by choice.
 
 Not finished (see the settings block near the top of the `<script>` in `index.html`):
 
