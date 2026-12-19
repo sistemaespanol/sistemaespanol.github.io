@@ -1,2 +1,7 @@
 ﻿# Private files kept on this computer only
 docs/reel-caption-screenshot.png
+
+# Claude Code skills installed on this computer (reinstall on other devices)
+.claude/skills/
+skills-lock.json
+.hallmark/
