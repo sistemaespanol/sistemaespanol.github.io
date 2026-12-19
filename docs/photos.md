@@ -57,6 +57,7 @@ Change the `alt="..."` text too. It describes the photo for people using screen 
 
 Photos are cropped to fit their space. Add `data-focus` to the `<img>` to choose which part stays in view:
 
+- `data-focus="very-top"` keeps the very top edge
 - `data-focus="top"` keeps the top
 - `data-focus="center"` keeps the middle
 - `data-focus="bottom"` keeps the bottom

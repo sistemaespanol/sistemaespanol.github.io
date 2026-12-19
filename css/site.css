@@ -7,8 +7,8 @@
 /* Hallmark · dropped #prices, the Prices panel, its yearly fees and #yr · the teacher does not want prices on the site; the footer year is gone so it never shows a wrong year */
 /* Hallmark · reworded "All levels" and "Math" tiles, Math first · owner asked for math and Spanish to lead · the two coloured words in the h1 are the hero signature and appear once */
 /* Hallmark · dropped the "Results" heading · the result itself is the heading of its panel */
-@import url("./tokens.css?v=20261219b");
-@import url("./base.css?v=20261219b");
+@import url("./tokens.css?v=20261219c");
+@import url("./base.css?v=20261219c");
 
 /* language switch: only the chosen language shows */
 html[lang="en"] [data-lang="es"] { display: none !important; }
@@ -213,6 +213,7 @@ button:disabled { opacity: 0.5; cursor: not-allowed; }
 .collage img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius-card); border: 8px solid var(--color-card); }
 .collage .atropos { border-radius: var(--radius-card); }
 .collage .atropos-inner { border-radius: var(--radius-card); }
+img[data-focus="very-top"] { object-position: 50% 4%; }
 img[data-focus="top"] { object-position: 50% 22%; }
 img[data-focus="center"] { object-position: 50% 50%; }
 img[data-focus="bottom"] { object-position: 50% 78%; }
