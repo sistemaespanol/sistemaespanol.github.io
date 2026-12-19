@@ -436,7 +436,8 @@
       var n=Math.max(1,Math.min(5,r.stars||5));
       st.textContent="★★★★★".slice(0,n); st.setAttribute("aria-label",n+" / 5");
       var p=document.createElement("p"); p.textContent=r.text;
-      d.appendChild(st); d.appendChild(p);
+      d.appendChild(st);
+      if(r.text) d.appendChild(p);   // a review can be stars only
       if(r.text.length>280){
         p.className="clamp";
         var more=bi("button","Read more","Leer más"); more.type="button"; more.className="more";
@@ -473,7 +474,7 @@
       var items=rows.slice(1).map(function(r){
         return { name:(r[iName]||"").trim(), what:(r[iCls]||"").trim(),
                  stars:parseInt(r[iRate],10)||5, text:(r[iText]||"").trim() };
-      }).filter(function(x){ return x.text; });   // same order as the sheet's rows
+      }).filter(function(x){ return x.text || x.name; });   // same order as the sheet's rows; skip fully blank rows
       showReviews(items);
     }).catch(function(){ /* keep the empty-state message */ });
   }
