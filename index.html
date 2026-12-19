@@ -30,12 +30,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
-<!-- The first photo loads early: rosa-class.jpg on computers, markers.jpg on phones. Change these two names if you change the first slide or data-phone-first. -->
-<link rel="preload" as="image" href="img/rosa-class.jpg" media="(min-width: 40.01rem)">
-<link rel="preload" as="image" href="img/markers.jpg" media="(max-width: 40rem)">
+<!-- The first photo loads early: the first data-show="wide" photo on wide screens, the first data-show="tall" photo on tall screens. Change these two names if you change those. -->
+<link rel="preload" as="image" href="img/online-lesson.jpg" media="(orientation: landscape)">
+<link rel="preload" as="image" href="img/word-search.jpg" media="(orientation: portrait)">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.32/dist/lenis.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/atropos@2.0.2/atropos.min.css" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/site.css?v=20261219b">
 <script type="application/ld+json" id="ld-business">
 {
   "@context": "https://schema.org",
@@ -327,12 +327,17 @@
 <section class="hero" id="top">
   <div class="slides" aria-roledescription="carousel" aria-label="Photos from our classes">
     <!-- SLIDESHOW PHOTOS: one <figure> per photo, shown in this order. Copy a line to add a photo, delete a line to remove one.
-         data-focus="top", "center" or "bottom" picks which part of the photo stays in view when it gets cropped.
-         data-phone-first marks the photo that phones show first (a tall photo looks best there). -->
-    <figure class="slide on"><img src="img/rosa-class.jpg" alt="Rosa with two of her students during a class, all smiling" width="1600" height="900" fetchpriority="high" data-focus="center"></figure>
-    <figure class="slide" data-phone-first><img src="img/markers.jpg" alt="A young student writing with colored markers" width="1200" height="1600" data-focus="top"></figure>
-    <figure class="slide"><img src="img/reading-arturo.jpg" alt="A young student reading an Arthur book in Spanish" width="1600" height="1200" loading="lazy" data-focus="center"></figure>
-    <figure class="slide"><img src="img/tablet-lesson.jpg" alt="A student waving next to her tablet and math workbook during a lesson" width="1600" height="1200" loading="lazy" data-focus="center"></figure>
+         data-show="wide" photos show on computers and other wide screens. data-show="tall" photos show on phones.
+         Use wide (landscape) photos for "wide" and tall (portrait) photos for "tall", so nothing gets cut off badly.
+         data-focus="top", "center" or "bottom" picks which part of the photo stays in view when it gets cropped. -->
+    <figure class="slide on" data-show="wide"><img src="img/online-lesson.jpg" alt="Two students in an online Spanish lesson with Rosa on the laptop" width="960" height="720" fetchpriority="high" data-focus="center"></figure>
+    <figure class="slide" data-show="wide"><img src="img/flashcards-reading.jpg" alt="A student writing next to Spanish picture cards and a storybook" width="960" height="720" loading="lazy" data-focus="center"></figure>
+    <figure class="slide" data-show="wide"><img src="img/sentences.jpg" alt="A student writing Spanish sentences on a whiteboard" width="1080" height="810" loading="lazy" data-focus="center"></figure>
+    <figure class="slide" data-show="wide"><img src="img/reading-group.jpg" alt="Four students reading their Spanish books around a table" width="960" height="720" loading="lazy" data-focus="center"></figure>
+    <figure class="slide" data-show="tall"><img src="img/word-search.jpg" alt="A student doing a Spanish verb word search" width="1000" height="1333" data-focus="center"></figure>
+    <figure class="slide" data-show="tall"><img src="img/yellow-bow.jpg" alt="A student with a yellow bow working in her Spanish spelling book" width="720" height="960" loading="lazy" data-focus="center"></figure>
+    <figure class="slide" data-show="tall"><img src="img/writing-boards.jpg" alt="Teen students writing Spanish paragraphs on whiteboards" width="720" height="960" loading="lazy" data-focus="center"></figure>
+    <figure class="slide" data-show="tall"><img src="img/math-pair.jpg" alt="Two students working on math problems" width="1000" height="1333" loading="lazy" data-focus="center"></figure>
     <div class="slide-ctl" hidden>
       <button type="button" class="pause" aria-pressed="false"><svg viewBox="0 0 14 14" aria-hidden="true"><path class="i-pause" d="M2 1h3.5v12H2zM8.5 1H12v12H8.5z"/><path class="i-play" d="M3 1l10 6-10 6z" style="display:none"/></svg><span class="visually-hidden"><span data-lang="en">Pause the photos</span><span data-lang="es">Pausar las fotos</span></span></button>
     </div>
@@ -473,13 +478,13 @@
     <!-- CLASS PHOTOS: one <li> per photo. To add a photo, put the file in img/ and copy a line. To remove one, delete its line. Any number works. -->
     <ul class="collage">
       <li><img src="img/syllables.jpg" alt="A student building Spanish syllables with letter tiles" width="1000" height="1333" loading="lazy" data-focus="center"></li>
-      <li><img src="img/math-pair.jpg" alt="Two students working on math problems" width="1000" height="1333" loading="lazy" data-focus="center"></li>
-      <li><img src="img/sentences.jpg" alt="A student writing Spanish sentences on a whiteboard" width="1080" height="810" loading="lazy" data-focus="center"></li>
+      <li><img src="img/class-writing.jpg" alt="Two young students writing in their Spanish workbooks" width="1600" height="1200" loading="lazy" data-focus="center"></li>
+      <li><img src="img/letter-cards.jpg" alt="A student spelling el vestido with letter cards" width="1000" height="1333" loading="lazy" data-focus="center"></li>
       <li><img src="img/fact-family.jpg" alt="A whiteboard with a division problem and a fact family worked out in marker" width="1000" height="1333" loading="lazy" data-focus="center"></li>
       <li><img src="img/verb-poster.jpg" alt="A student drawing a Spanish vocabulary and verb poster" width="1400" height="1050" loading="lazy" data-focus="center"></li>
-      <li><img src="img/writing-boards.jpg" alt="Teen students writing Spanish paragraphs on whiteboards" width="720" height="960" loading="lazy" data-focus="center"></li>
+      <li><img src="img/syllable-words.jpg" alt="A student matching Spanish syllables to make words in a workbook" width="1000" height="1333" loading="lazy" data-focus="center"></li>
       <li><img src="img/ap-prep.jpg" alt="A student studying with an AP Spanish Language and Culture prep book" width="852" height="1280" loading="lazy" data-focus="bottom"></li>
-      <li><img src="img/word-search.jpg" alt="A student doing a Spanish verb word search" width="1000" height="1333" loading="lazy" data-focus="center"></li>
+      <li><img src="img/math-tablet.jpg" alt="A student working on graphs on a tablet with a calculator and notebook" width="1000" height="1333" loading="lazy" data-focus="center"></li>
     </ul>
   </div>
 </section>
@@ -693,41 +698,50 @@
   });
 
   // ================= Photo slideshow on the first screen =================
+  // Wide screens show the data-show="wide" photos, tall screens (phones) the data-show="tall" ones.
   (function(){
-    var slides = document.querySelectorAll(".slide"), ctl = document.querySelector(".slide-ctl");
-    if(slides.length < 2 || !ctl) return;
-    ctl.hidden = false;
+    var all = Array.prototype.slice.call(document.querySelectorAll(".slide")), ctl = document.querySelector(".slide-ctl");
+    if(!all.length || !ctl) return;
     var pauseBtn = ctl.querySelector(".pause");
     var iPause = pauseBtn.querySelector(".i-pause"), iPlay = pauseBtn.querySelector(".i-play");
-    // one dot per photo, made here so adding a photo needs no other change
-    slides.forEach(function(s, k){
-      var d = bi("button", "Photo " + (k+1), "Foto " + (k+1));
-      d.type = "button"; d.className = "dot";
-      d.innerHTML = '<span class="visually-hidden">' + d.innerHTML + '</span>';
-      ctl.appendChild(d);
-    });
-    var dots = ctl.querySelectorAll(".dot");
-    // phones lead with the photo marked data-phone-first, wider screens with the first photo
-    var phoneFirst = 0;
-    slides.forEach(function(s, k){ if(s.hasAttribute("data-phone-first")) phoneFirst = k; });
-    var cur = window.matchMedia("(max-width: 40rem)").matches ? phoneFirst : 0, timer = null;
-    var playing = !reduceMotion.matches;
+    var tallScreen = window.matchMedia("(orientation: portrait)");
+    var slides = [], dots = [], cur = 0, timer = null, playing = !reduceMotion.matches;
     function show(i){
+      if(!slides.length) return;
       cur = (i + slides.length) % slides.length;
-      slides.forEach(function(s, k){ s.classList.toggle("on", k===cur); });
+      all.forEach(function(s){ s.classList.toggle("on", s === slides[cur]); });
       dots.forEach(function(d, k){ d.setAttribute("aria-current", String(k===cur)); });
     }
     function tick(){ show(cur + 1); }
     function setPlaying(p){
       playing = p; clearInterval(timer);
-      if(p) timer = setInterval(tick, 6000);
+      if(p && slides.length > 1) timer = setInterval(tick, 6000);
       pauseBtn.setAttribute("aria-pressed", String(!p));
       iPause.style.display = p ? "" : "none"; iPlay.style.display = p ? "none" : "";
     }
-    dots.forEach(function(d, k){ d.addEventListener("click", function(){ show(k); if(playing) setPlaying(true); }); });
+    function build(){
+      var want = tallScreen.matches ? "tall" : "wide";
+      slides = all.filter(function(s){ var v = s.getAttribute("data-show"); return !v || v === want; });
+      if(!slides.length) slides = all;
+      all.forEach(function(s){ s.hidden = slides.indexOf(s) < 0; });
+      // the first photo of the set loads right away
+      var first = slides[0].querySelector("img"); if(first) first.loading = "eager";
+      dots.forEach(function(d){ d.remove(); }); dots = [];
+      // one dot per photo, made here so adding a photo needs no other change
+      slides.forEach(function(s, k){
+        var d = bi("button", "Photo " + (k+1), "Foto " + (k+1));
+        d.type = "button"; d.className = "dot";
+        d.innerHTML = '<span class="visually-hidden">' + d.innerHTML + '</span>';
+        d.addEventListener("click", function(){ show(k); if(playing) setPlaying(true); });
+        ctl.appendChild(d); dots.push(d);
+      });
+      ctl.hidden = slides.length < 2;
+      show(0); setPlaying(playing);
+    }
     pauseBtn.addEventListener("click", function(){ setPlaying(!playing); });
     document.addEventListener("visibilitychange", function(){ if(document.hidden) clearInterval(timer); else if(playing) setPlaying(true); });
-    show(cur); setPlaying(playing);
+    if(tallScreen.addEventListener) tallScreen.addEventListener("change", build);
+    build();
   })();
 
   // ================= Photos that may not exist yet (Rosa's portrait) =================

@@ -87,6 +87,7 @@ The suggested path is to keep the draft's content and its rainbow look, since it
 ## Working rules
 
 - Preview locally and check at phone width before pushing.
+- After changing anything in `css/`, raise the `?v=` number on `css/site.css` (in `index.html` and `404.html`) and on the two `@import` lines at the top of `site.css`, then run the build. Otherwise visitors keep the old styles cached for a while.
 - Show Melissa a change before pushing it to the live site.
 - The repo will be public if it uses free GitHub Pages. Keep passwords, private notes and anything not meant for the public out of it.
 - Some photos show students. Before launch, confirm with Melissa that parents are fine with those photos being public.

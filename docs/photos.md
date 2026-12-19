@@ -4,7 +4,7 @@ All photos live in the `img` folder. The site has three places that show photos:
 
 | Where on the page | Files it uses now | Where to change it in `index.html` |
 |---|---|---|
-| The slideshow at the very top | `rosa-class.jpg`, `markers.jpg`, `reading-arturo.jpg`, `tablet-lesson.jpg` | Search for `SLIDESHOW PHOTOS` |
+| The slideshow at the very top | Computers: `online-lesson.jpg`, `flashcards-reading.jpg`, `sentences.jpg`, `reading-group.jpg`. Phones: `word-search.jpg`, `yellow-bow.jpg`, `writing-boards.jpg`, `math-pair.jpg` | Search for `SLIDESHOW PHOTOS` |
 | "In our classes" | 8 photos, `syllables.jpg` to `word-search.jpg` | Search for `CLASS PHOTOS` |
 | "About Rosa" | `rosa.jpg` | Search for `PHOTO OF ROSA` |
 
@@ -12,13 +12,13 @@ All photos live in the `img` folder. The site has three places that show photos:
 
 Give the new photo the same file name as the old one and replace the old file in `img`. Nothing else needs to change.
 
-The name has to match exactly, capital letters included: `Reading-Arturo.JPG` is not the same as `reading-arturo.jpg`.
+The name has to match exactly, capital letters included: `Reading-Group.JPG` is not the same as `reading-group.jpg`.
 
 You can do this without any code, straight on GitHub:
 
 1. Go to https://github.com/sistemaespanol/sistemaespanol.github.io and open the `img` folder.
 2. Click **Add file**, then **Upload files**.
-3. Drag in the photo, named exactly like the one it replaces (for example `reading-arturo.jpg`).
+3. Drag in the photo, named exactly like the one it replaces (for example `reading-group.jpg`).
 4. Click **Commit changes**. The live site updates in a minute or two. If you still see the old photo after that, refresh the page (on a computer, Ctrl+Shift+R).
 
 If you work on the computer copy instead, replace the file in `img`, then commit and push as usual.
@@ -36,17 +36,17 @@ In `index.html`, each photo is one line. Open `index.html` in any text editor (N
 For example, this is one slideshow line:
 
 ```html
-<figure class="slide"><img src="img/tablet-lesson.jpg" alt="A student waving next to her tablet and math workbook during a lesson" width="1600" height="1200" loading="lazy" data-focus="center"></figure>
+<figure class="slide" data-show="wide"><img src="img/reading-group.jpg" alt="Four students reading their Spanish books around a table" width="960" height="720" loading="lazy" data-focus="center"></figure>
 ```
 
 A new photo pasted below it might be:
 
 ```html
-<figure class="slide"><img src="img/reading-group.jpg" alt="Two students reading together" width="1200" height="900" loading="lazy" data-focus="center"></figure>
+<figure class="slide" data-show="wide"><img src="img/new-photo.jpg" alt="Two students reading together" width="1200" height="900" loading="lazy" data-focus="center"></figure>
 ```
 
 - **Slideshow:** under `SLIDESHOW PHOTOS`, each photo is a `<figure class="slide">` line. Copy a line and change the file name and the description to add a photo. Delete a line to remove one. Photos show in the order of the lines. The little dots under the slideshow update by themselves.
-  - The first line is special: it has `class="slide on"` and `fetchpriority="high"` so it shows right away. If you move a different photo to the top, give it those two and take them off the old first line. Other lines keep `loading="lazy"`.
+  - The first line is special: it has `class="slide on"` and `fetchpriority="high"` so it shows right away on computers. If you move a different photo to the top, give it those two and take them off the old first line. The first `data-show="tall"` line has no `loading="lazy"`, so phones get it right away; keep it that way for whichever tall photo comes first.
 - **In our classes:** under `CLASS PHOTOS`, each photo is an `<li>` line. Copy or delete lines the same way. Any number works. Even numbers (4, 6, 8) fill the rows best on a computer.
 
 Change the `alt="..."` text too. It describes the photo for people using screen readers, and for Google.
@@ -62,13 +62,13 @@ Photos are cropped to fit their space. Add `data-focus` to the `<img>` to choose
 - `data-focus="bottom"` keeps the bottom
 - `data-focus="left"` or `data-focus="right"` for wide photos
 
-Example: `<img src="img/reading-arturo.jpg" alt="..." data-focus="bottom">`
+Example: `<img src="img/reading-group.jpg" alt="..." data-focus="bottom">`
 
-## Which photo phones see first
+## Photos for computers and for phones
 
-Phones are tall, so the slideshow starts with a tall photo there. That photo has `data-phone-first` on its `<figure>`. Move `data-phone-first` to another line to change which one phones see first.
+The slideshow has two sets of photos. Lines with `data-show="wide"` show on computers and other wide screens; use wide (landscape) photos there. Lines with `data-show="tall"` show on phones; use tall (portrait) photos there. That way every photo fills its screen without cutting anyone off. Each set plays in the order of its lines.
 
-Near the top of `index.html` two `<link rel="preload">` lines name the first photo for computers (`rosa-class.jpg`) and for phones (`markers.jpg`), so they load a little sooner. If you change the first slide or move `data-phone-first`, change those two names too. If you forget, nothing breaks; the page is just a little slower. Also leave `loading="lazy"` off the phone-first photo.
+Near the top of `index.html` two `<link rel="preload">` lines name the first wide photo (`online-lesson.jpg`) and the first tall photo (`word-search.jpg`), so they load a little sooner. If you change the first photo of either set, change those names too. If you forget, nothing breaks; the page is just a little slower.
 
 ## Photo tips
 

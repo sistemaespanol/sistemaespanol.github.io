@@ -7,8 +7,8 @@
 /* Hallmark · dropped #prices, the Prices panel, its yearly fees and #yr · the teacher does not want prices on the site; the footer year is gone so it never shows a wrong year */
 /* Hallmark · reworded "All levels" and "Math" tiles, Math first · owner asked for math and Spanish to lead · the two coloured words in the h1 are the hero signature and appear once */
 /* Hallmark · dropped the "Results" heading · the result itself is the heading of its panel */
-@import url("./tokens.css");
-@import url("./base.css");
+@import url("./tokens.css?v=20261219b");
+@import url("./base.css?v=20261219b");
 
 /* language switch: only the chosen language shows */
 html[lang="en"] [data-lang="es"] { display: none !important; }
@@ -79,6 +79,7 @@ body.menu-open { overflow: hidden; }
 .slides { position: relative; z-index: var(--z-raised); height: clamp(460px, 72vh, 820px); border-radius: 0 0 var(--radius-panel) var(--radius-panel); overflow: hidden; background: var(--color-paper-3); }
 .slide { position: absolute; inset: 0; margin: 0; transition: opacity var(--dur-slide) var(--ease-in-out); }
 html:not(.js) .slide:not(:first-of-type) { display: none; }
+.slide[hidden] { display: none; }
 .js .slide:not(.on) { opacity: 0; }
 .slide img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.06); transition: transform 7s linear; }
 .slide.on img { transform: scale(1); }
