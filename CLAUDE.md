@@ -1,0 +1,81 @@
+# Sistema de Español website
+
+Handoff from a Claude chat on 2026-12-18. Melissa Elizondo is building this site for her mom's tutoring business. This folder is the starting point for the real site.
+
+## What is in this folder
+
+- `index.html` is the current draft. One file, with the CSS and JavaScript inside it. Treat it as the source of truth for content.
+- `img/` holds the logo and four class photos the draft uses.
+- `docs/reel-notes.md` is the design advice Melissa wants applied (from an Instagram reel and the article behind it).
+- `docs/reel-caption-screenshot.png` is her screenshot of the reel's caption.
+
+## The business
+
+- Name: Sistema de Español R. Elizondo. Legal name: Sistemaespanolrelizondo, LLC.
+- Teacher and director: Rosa I. Elizondo. Teaching since 1992. Bilingual. Bachelor's in Education, Master's in Psychopedagogy.
+- Location: McAllen, Texas, plus online classes.
+- Students: kids, teens and adults.
+- Subjects: Spanish (where it started), math at all levels in English or Spanish, English, AP Spanish (Language and Culture, and Literature), SAT Math, TSI.
+- Phone (call or text): (956) 739-8492
+- Email: Sistemaespanol@gmail.com
+- TikTok: https://www.tiktok.com/@sistemadeespanol
+- Instagram: https://www.instagram.com/sistemaespanolr.elizondo/
+- Prices, yearly fees, group size and the AP result are in `index.html`. Do not change any of them without asking Melissa.
+- Until now the business has grown only by word of mouth. This is its first website. Social media promotion comes after the site is live.
+
+## Requirements Melissa set
+
+1. English and Spanish, with a language switch. Every piece of text needs both versions. The draft does this with `data-lang="en"` and `data-lang="es"` spans.
+2. Free hosting that does not depend on Claude. The plan is GitHub Pages from a GitHub repo.
+3. Easy to change later. Keep it simple: plain HTML, CSS and a little JavaScript. No build step or framework unless Melissa asks for one.
+4. Her mom does not want her phone flooded with booking calls. Class requests should go through the online form and land somewhere she can log into and read (a dashboard). The phone number can still be shown.
+5. Parent reviews are collected through a Google Form and shown on the site once approved.
+6. Real photos of classes and of Rosa.
+7. Site text must read like a person wrote it. No em dashes, no "not only... but also", no tidy three-item lists for effect, no stock marketing words. Plain and varied phrasing, in both languages.
+8. Works well on phones. Most parents will open it from a text or social media link.
+
+## What is finished and what is not
+
+Finished in the draft:
+
+- All sections: top section, classes, prices, results, about, photo gallery, reviews, request form, contact, footer.
+- Language switch that remembers the choice.
+- Look based on the rainbow colors in the logo (Fredoka and Nunito fonts).
+- "Leave a review" button linked to the review Google Form.
+
+Not finished (see the settings block near the top of the `<script>` in `index.html`):
+
+- `REVIEWS_CSV_URL` is empty. It needs the link to a published Google Sheet tab of approved reviews. Until then the reviews section shows a "reviews are on the way" message.
+- `REQUEST_FORM` is empty. It needs a Google Form `formResponse` address and the `entry.` IDs for each field. Until then the form falls back to opening the visitor's email app, which does not meet requirement 4.
+- No photo of Rosa in the About section yet. There is an HTML comment marking the spot.
+- The `<meta name="claude:search">` tag was only for the Claude draft. Remove it.
+- Not on GitHub yet, and no custom domain yet. See the hosting plan below.
+
+Ask Melissa for the Google Form and Sheet details. Do not invent them.
+
+## Hosting and workflow plan (decided)
+
+- Melissa is working in the Claude Code desktop app (the Code tab), starting on this computer with a local session in this folder.
+- All code lives in one GitHub repo. That repo is the single real copy. Two devices will each keep their own copy and pull and push on their own.
+- Start of every session: pull the latest. End of every session: commit and push. Do not leave unpushed work on a device.
+- The site is published with GitHub Pages from that repo. On a free GitHub account that means the repo is public.
+- First-time setup still to do, in this order:
+  1. Check that git is installed and that this computer is signed in to GitHub. Ask Melissa which GitHub account should own the repo. The owner account is the one that hosts the site.
+  2. Create the repo and push this folder to it.
+  3. Turn on Pages in the repo settings and confirm the site loads at its `github.io` address.
+  4. On the second device, clone the repo.
+- A custom domain is planned but not bought yet. When Melissa has one: add it in the repo's Pages settings first, then add the DNS records GitHub lists at the registrar, then turn on "Enforce HTTPS". Buying the domain and logging in to the registrar are Melissa's steps. Relative paths like `img/logo.png` already work on both the `github.io` address and a custom domain, so keep paths relative.
+
+## Design direction
+
+Melissa saw a reel about making AI-built sites look less generic and wants that applied here. Read `docs/reel-notes.md` first.
+
+The suggested path is to keep the draft's content and its rainbow look, since it matches the logo, and polish it: a stronger top section, better spacing and type, a few small animations. The same chat also sketched three alternative looks (bright "Fiesta", chalkboard-green "Pizarrón", black-and-white "Limpio" with one blue accent). Melissa has not picked between polishing and restyling, so ask her before a full restyle.
+
+## Working rules
+
+- Preview locally and check at phone width before pushing.
+- Show Melissa a change before pushing it to the live site.
+- The repo will be public if it uses free GitHub Pages. Keep passwords, private notes and anything not meant for the public out of it.
+- Some photos show students. Before launch, confirm with Melissa that parents are fine with those photos being public.
+- Never add made-up reviews, numbers or claims. Leave a visible placeholder and ask.
