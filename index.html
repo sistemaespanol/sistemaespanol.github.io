@@ -35,7 +35,7 @@
 <link rel="preload" as="image" href="img/word-search.jpg" media="(orientation: portrait)">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.32/dist/lenis.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/atropos@2.0.2/atropos.min.css" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="css/site.css?v=20261222c">
+<link rel="stylesheet" href="css/site.css?v=20261222e">
 <script type="application/ld+json" id="ld-business">
 {
   "@context": "https://schema.org",
@@ -358,12 +358,12 @@
          data-focus="top", "center" or "bottom" picks which part of the photo stays in view when it gets cropped. -->
     <figure class="slide on" data-show="wide"><img src="img/online-lesson.jpg" alt="Two students in an online Spanish lesson with Rosa on the laptop" width="1920" height="1440" fetchpriority="high" data-focus="center"></figure>
     <figure class="slide" data-show="wide"><img src="img/flashcards-reading.jpg" alt="A student writing next to Spanish picture cards and a storybook" width="1920" height="1440" loading="lazy" data-focus="very-top"></figure>
-    <figure class="slide" data-show="wide"><img src="img/sentences.jpg" alt="A student writing Spanish sentences on a whiteboard" width="1080" height="810" loading="lazy" data-focus="center"></figure>
+    <figure class="slide" data-show="wide"><img src="img/sentences.jpg" alt="A student writing Spanish sentences on a whiteboard" width="1920" height="1440" loading="lazy" data-focus="top"></figure>
     <figure class="slide" data-show="wide"><img src="img/reading-group.jpg" alt="Four students reading their Spanish books around a table" width="1920" height="1440" loading="lazy" data-focus="top"></figure>
-    <figure class="slide" data-show="tall"><img src="img/word-search.jpg" alt="A student doing a Spanish verb word search" width="1000" height="1333" data-focus="center"></figure>
-    <figure class="slide" data-show="tall"><img src="img/yellow-bow.jpg" alt="A student with a yellow bow working in her Spanish spelling book" width="720" height="960" loading="lazy" data-focus="center"></figure>
-    <figure class="slide" data-show="tall"><img src="img/writing-boards.jpg" alt="Teen students writing Spanish paragraphs on whiteboards" width="720" height="960" loading="lazy" data-focus="center"></figure>
-    <figure class="slide" data-show="tall"><img src="img/math-pair.jpg" alt="Two students working on math problems" width="1000" height="1333" loading="lazy" data-focus="center"></figure>
+    <figure class="slide" data-show="tall"><img src="img/word-search.jpg" alt="A student doing a Spanish verb word search" width="1200" height="1600" data-focus="center"></figure>
+    <figure class="slide" data-show="tall"><img src="img/yellow-bow.jpg" alt="A student with a yellow bow working in her Spanish spelling book" width="1200" height="1600" loading="lazy" data-focus="center"></figure>
+    <figure class="slide" data-show="tall"><img src="img/writing-boards.jpg" alt="Teen students writing Spanish paragraphs on whiteboards" width="1200" height="1600" loading="lazy" data-focus="center"></figure>
+    <figure class="slide" data-show="tall"><img src="img/math-pair.jpg" alt="Two students working on math problems" width="1200" height="1600" loading="lazy" data-focus="center"></figure>
     <div class="slide-ctl" hidden>
       <button type="button" class="pause" aria-pressed="false"><svg viewBox="0 0 14 14" aria-hidden="true"><path class="i-pause" d="M2 1h3.5v12H2zM8.5 1H12v12H8.5z"/><path class="i-play" d="M3 1l10 6-10 6z" style="display:none"/></svg><span class="visually-hidden"><span data-lang="en">Pause the photos</span><span data-lang="es">Pausar las fotos</span></span></button>
     </div>
@@ -488,7 +488,7 @@
   <div class="container about-in">
     <!-- PHOTO OF ROSA: save it as img/rosa.jpg (a tall photo works best). Until that file exists, the dashed placeholder shows. -->
     <figure class="portrait" data-slot>
-      <img src="img/rosa.jpg" alt="Rosa I. Elizondo, teacher and director" width="800" height="1000" loading="lazy" data-optional>
+      <img src="img/rosa.jpg" alt="Rosa I. Elizondo, teacher and director" width="1200" height="1500" loading="lazy" data-optional>
       <figcaption class="slot-note"><span data-lang="en">Photo of Rosa goes here</span><span data-lang="es">Aquí va una foto de Rosa</span><small>img/rosa.jpg</small></figcaption>
     </figure>
     <div>
@@ -516,7 +516,7 @@
       <li><img src="img/fact-family.jpg" alt="A whiteboard with a division problem and a fact family worked out in marker" width="1000" height="1333" loading="lazy" data-focus="center"></li>
       <li><img src="img/verb-poster.jpg" alt="A student drawing a Spanish vocabulary and verb poster" width="1400" height="1050" loading="lazy" data-focus="center"></li>
       <li><img src="img/syllable-words.jpg" alt="A student matching Spanish syllables to make words in a workbook" width="1000" height="1333" loading="lazy" data-focus="center"></li>
-      <li><img src="img/ap-prep.jpg" alt="A student studying with an AP Spanish Language and Culture prep book" width="852" height="1280" loading="lazy" data-focus="bottom"></li>
+      <li><img src="img/ap-prep.jpg" alt="A student studying with an AP Spanish Language and Culture prep book" width="1065" height="1600" loading="lazy" data-focus="bottom"></li>
       <li><img src="img/math-tablet.jpg" alt="A student working on graphs on a tablet with a calculator and notebook" width="1000" height="1333" loading="lazy" data-focus="center"></li>
     </ul>
   </div>
@@ -541,73 +541,79 @@
 <section class="panel p-faq" id="faq">
   <div class="container faq-in">
     <h2 class="panel-title reveal"><span data-lang="en">Questions families ask</span><span data-lang="es">Preguntas de las familias</span></h2>
-    <!-- FAQ: three groups, one <details> per question. The search data for Google is rebuilt from these by scripts/build-es.mjs -->
-    <h3 class="faq-group"><span data-lang="en">Classes and subjects</span><span data-lang="es">Clases y materias</span></h3>
-    <div class="faq-list">
-      <details class="qa">
-        <summary><span data-lang="en">Do you teach math in English or in Spanish?</span><span data-lang="es">¿Las clases de matemáticas son en inglés o en español?</span></summary>
-        <p><span data-lang="en">Both. We teach math at every level, from first grade to geometry, precalculus, SAT Math, TSI Math and more.</span><span data-lang="es">En los dos idiomas. Enseñamos matemáticas en todos los niveles, desde primer grado hasta geometría, precálculo, SAT Math, TSI Math y más.</span></p>
-      </details>
-      <details class="qa">
-        <summary><span data-lang="en">Who are the Spanish classes for?</span><span data-lang="es">¿Para quién son las clases de español?</span></summary>
-        <p><span data-lang="en">Anyone who wants to learn: kids, teens and adults, at any level. We also prepare students for AP Spanish Language and Culture and AP Spanish Literature.</span><span data-lang="es">Para todos los que quieran aprender: niños, jóvenes y adultos, de cualquier nivel. También preparamos a estudiantes para AP Spanish Language and Culture y AP Spanish Literature.</span></p>
-      </details>
-      <details class="qa">
-        <summary><span data-lang="en">Can you help with schoolwork?</span><span data-lang="es">¿Pueden ayudar con la tarea de la escuela?</span></summary>
-        <p><span data-lang="en">Yes. Our academic support includes reviewing school topics and answering homework questions, so your student moves forward with confidence.</span><span data-lang="es">Sí. Nuestro apoyo académico incluye repasar los temas de la escuela y resolver dudas de la tarea, para que el alumno avance con seguridad.</span></p>
-      </details>
-      <details class="qa">
-        <summary><span data-lang="en">How will I know how my child is doing?</span><span data-lang="es">¿Cómo sabré cómo va mi hijo o hija?</span></summary>
-        <p><span data-lang="en">If you have any questions about your child’s academic progress, please contact us and we will reply as soon as possible.</span><span data-lang="es">Para cualquier duda sobre el progreso académico de su hijo o hija, puede comunicarse con nosotros y le responderemos a la brevedad.</span></p>
-      </details>
-    </div>
-    <h3 class="faq-group"><span data-lang="en">Prices, schedule and location</span><span data-lang="es">Precios, horarios y ubicación</span></h3>
-    <div class="faq-list">
-      <details class="qa">
-        <summary><span data-lang="en">How much do classes cost?</span><span data-lang="es">¿Cuánto cuestan las clases?</span></summary>
-        <p><span data-lang="en">From $110 a month*, for four hours of Spanish classes. Costs vary by class.</span><span data-lang="es">Desde $110 al mes*, por cuatro horas de clase de español. Los costos varían según la clase.</span></p>
-        <p class="fine"><span data-lang="en">*Plus annual enrollment and materials.</span><span data-lang="es">*Más inscripción anual y material.</span></p>
-      </details>
-      <details class="qa">
-        <summary><span data-lang="en">How long is a class, and how big are the groups?</span><span data-lang="es">¿Cuánto dura una clase y de qué tamaño son los grupos?</span></summary>
-        <p><span data-lang="en">Monthly classes are one hour a week, at the same time every week. Groups have 4 students at most, and a group can start with just one student. One-on-one classes are also available. We follow the school calendar, so we take the same breaks as local schools.</span><span data-lang="es">Las clases mensuales son de una hora por semana, en el mismo horario cada semana. Los grupos son de 4 estudiantes como máximo, y un grupo puede empezar con una sola persona. También hay clases privadas, uno a uno. Seguimos el calendario escolar, así que descansamos en las mismas vacaciones que las escuelas.</span></p>
-      </details>
-      <details class="qa">
-        <summary><span data-lang="en">Do you offer summer classes?</span><span data-lang="es">¿Tienen clases en verano?</span></summary>
-        <p><span data-lang="en">Yes. In the summer we offer intensive Spanish and math courses, plus catch-up classes so students are ready for the next school year.</span><span data-lang="es">Sí, en verano ofrecemos cursos intensivos de español y matemáticas, y clases de nivelación para que los alumnos lleguen preparados al siguiente año escolar.</span></p>
-      </details>
-      <details class="qa">
-        <summary><span data-lang="en">What if my student misses a class?</span><span data-lang="es">¿Qué pasa si mi estudiante falta a una clase?</span></summary>
-        <p><span data-lang="en">With 24 hours’ notice, we reschedule the class within the same month, depending on available times.</span><span data-lang="es">Con aviso de 24 horas, reprogramamos la clase dentro del mismo mes, según los horarios disponibles.</span></p>
-      </details>
-      <details class="qa">
-        <summary><span data-lang="en">Are classes in person or online?</span><span data-lang="es">¿Las clases son en persona o en línea?</span></summary>
-        <p><span data-lang="en">Both. In person in McAllen, or online from anywhere in the Rio Grande Valley and beyond.</span><span data-lang="es">Las dos. En persona en McAllen, o en línea desde cualquier parte del Valle o de más lejos.</span></p>
-      </details>
-      <details class="qa">
-        <summary><span data-lang="en">Where are the in-person classes?</span><span data-lang="es">¿Dónde son las clases presenciales?</span></summary>
-        <p><span data-lang="en">At 711 W Nolana Ave, Suite 103J, in a central, easy-to-reach part of McAllen. We have parking and a waiting room for parents.</span><span data-lang="es">En 711 W Nolana Ave, Suite 103J, en una ubicación céntrica y de fácil acceso en McAllen. Contamos con estacionamiento y sala de espera para los padres.</span></p>
-      </details>
-      <details class="qa">
-        <summary><span data-lang="en">How do we get started?</span><span data-lang="es">¿Cómo empezamos?</span></summary>
-        <p><span data-lang="en">Send us a class request, or call or text (956) 739-8492. We reply within one day, usually by text, and together we choose the days and times. We are open Monday to Friday from 4 to 8 pm and Saturday from 10 am to 1 pm.</span><span data-lang="es">Mándenos una solicitud de clase, o llame o mande mensaje al (956) 739-8492. Respondemos en un día, casi siempre por mensaje, y juntos acordamos los días y el horario. Estamos abiertos de lunes a viernes de 4 a 8 pm y los sábados de 10 am a 1 pm.</span></p>
-      </details>
-    </div>
-    <h3 class="faq-group"><span data-lang="en">Exams</span><span data-lang="es">Exámenes</span></h3>
-    <div class="faq-list">
-      <details class="qa">
-        <summary><span data-lang="en">What do the AP Spanish, SAT Math and TSI Math classes include?</span><span data-lang="es">¿Qué incluyen las clases de AP Spanish, SAT Math y TSI Math?</span></summary>
-        <p><span data-lang="en">We work on each section of the exam with guided practice, practice tests and proven strategies. Our students arrive well prepared and confident on exam day.</span><span data-lang="es">Trabajamos cada sección del examen con práctica guiada, exámenes de prueba y estrategias comprobadas. Nuestros alumnos llegan bien preparados y con seguridad el día del examen.</span></p>
-      </details>
-      <details class="qa">
-        <summary><span data-lang="en">What is Credit by Exam for Spanish 1, 2 and 3?</span><span data-lang="es">¿Qué es el crédito por examen de Español 1, 2 y 3?</span></summary>
-        <p><span data-lang="en">It is an exam from UT High School for students in grades 3 to 12. Each level has two exams, A and B. Passing both earns a full year of credit. We prepare students for the exam. Registration and the exam itself are handled through their school or the institution that offers it.</span><span data-lang="es">Es un examen de UT High School, para alumnos de 3.º a 12.º grado. Cada nivel tiene dos exámenes, A y B. Al pasar los dos, el alumno recibe el crédito de un año completo. Nosotros preparamos al alumno para el examen. El registro y el examen se hacen por medio de su escuela o de la institución que lo ofrece.</span></p>
-      </details>
-      <details class="qa">
-        <summary><span data-lang="en">What is CLEP Spanish, and does UTRGV accept it?</span><span data-lang="es">¿Qué es CLEP Spanish y lo acepta UTRGV?</span></summary>
-        <p><span data-lang="en">CLEP is an exam that can give you college credit for what you already know. UTRGV gives credit for passing CLEP scores, so passing CLEP Spanish lets you skip the beginning Spanish courses. This helps most for a Spanish major or minor. UTRGV sets the score it accepts, so check its current catalog or testing center before you sign up. We prepare you for the exam, and every student we have prepared for CLEP or credit by exam has passed.</span><span data-lang="es">CLEP es un examen que puede darle crédito universitario por lo que ya sabe. UTRGV da crédito por calificaciones aprobatorias en CLEP, así que si pasa CLEP Spanish se salta los cursos básicos de español. Ayuda sobre todo si va a estudiar una carrera o especialidad menor en español. UTRGV decide la calificación que acepta, así que revise su catálogo actual o su centro de exámenes antes de inscribirse. Nosotros lo preparamos para el examen, y todos los estudiantes que hemos preparado para CLEP o crédito por examen han aprobado.</span></p>
-      </details>
-    </div>
+    <!-- FAQ: three dropdowns (faq-cat), with one qa item per question inside. The search data for Google is rebuilt from these by scripts/build-es.mjs -->
+    <details class="faq-cat">
+      <summary><h3><span data-lang="en">Classes and subjects</span><span data-lang="es">Clases y materias</span></h3></summary>
+      <div class="faq-list">
+        <details class="qa">
+          <summary><span data-lang="en">Do you teach math in English or in Spanish?</span><span data-lang="es">¿Las clases de matemáticas son en inglés o en español?</span></summary>
+          <p><span data-lang="en">Both. We teach math at every level, from first grade to geometry, precalculus, SAT Math, TSI Math and more.</span><span data-lang="es">En los dos idiomas. Enseñamos matemáticas en todos los niveles, desde primer grado hasta geometría, precálculo, SAT Math, TSI Math y más.</span></p>
+        </details>
+        <details class="qa">
+          <summary><span data-lang="en">Who are the Spanish classes for?</span><span data-lang="es">¿Para quién son las clases de español?</span></summary>
+          <p><span data-lang="en">Anyone who wants to learn: kids, teens and adults, at any level. We also prepare students for AP Spanish Language and Culture and AP Spanish Literature.</span><span data-lang="es">Para todos los que quieran aprender: niños, jóvenes y adultos, de cualquier nivel. También preparamos a estudiantes para AP Spanish Language and Culture y AP Spanish Literature.</span></p>
+        </details>
+        <details class="qa">
+          <summary><span data-lang="en">Can you help with schoolwork?</span><span data-lang="es">¿Pueden ayudar con la tarea de la escuela?</span></summary>
+          <p><span data-lang="en">Yes. Our academic support includes reviewing school topics and answering homework questions, so your student moves forward with confidence.</span><span data-lang="es">Sí. Nuestro apoyo académico incluye repasar los temas de la escuela y resolver dudas de la tarea, para que el alumno avance con seguridad.</span></p>
+        </details>
+        <details class="qa">
+          <summary><span data-lang="en">How will I know how my child is doing?</span><span data-lang="es">¿Cómo sabré cómo va mi hijo o hija?</span></summary>
+          <p><span data-lang="en">If you have any questions about your child’s academic progress, please contact us and we will reply as soon as possible.</span><span data-lang="es">Para cualquier duda sobre el progreso académico de su hijo o hija, puede comunicarse con nosotros y le responderemos a la brevedad.</span></p>
+        </details>
+      </div>
+    </details>
+    <details class="faq-cat">
+      <summary><h3><span data-lang="en">Prices, schedule and location</span><span data-lang="es">Precios, horarios y ubicación</span></h3></summary>
+      <div class="faq-list">
+        <details class="qa">
+          <summary><span data-lang="en">How much do classes cost?</span><span data-lang="es">¿Cuánto cuestan las clases?</span></summary>
+          <p><span data-lang="en">From $110 a month*, for four hours of Spanish classes. Costs vary by class.</span><span data-lang="es">Desde $110 al mes*, por cuatro horas de clase de español. Los costos varían según la clase.</span></p>
+          <p class="fine"><span data-lang="en">*Plus annual enrollment and materials.</span><span data-lang="es">*Más inscripción anual y material.</span></p>
+        </details>
+        <details class="qa">
+          <summary><span data-lang="en">How long is a class, and how big are the groups?</span><span data-lang="es">¿Cuánto dura una clase y de qué tamaño son los grupos?</span></summary>
+          <p><span data-lang="en">Monthly classes are one hour a week, at the same time every week. Groups have 4 students at most, and a group can start with just one student. One-on-one classes are also available. We follow the school calendar, so we take the same breaks as local schools.</span><span data-lang="es">Las clases mensuales son de una hora por semana, en el mismo horario cada semana. Los grupos son de 4 estudiantes como máximo, y un grupo puede empezar con una sola persona. También hay clases privadas, uno a uno. Seguimos el calendario escolar, así que descansamos en las mismas vacaciones que las escuelas.</span></p>
+        </details>
+        <details class="qa">
+          <summary><span data-lang="en">Do you offer summer classes?</span><span data-lang="es">¿Tienen clases en verano?</span></summary>
+          <p><span data-lang="en">Yes. In the summer we offer intensive Spanish and math courses, plus catch-up classes so students are ready for the next school year.</span><span data-lang="es">Sí, en verano ofrecemos cursos intensivos de español y matemáticas, y clases de nivelación para que los alumnos lleguen preparados al siguiente año escolar.</span></p>
+        </details>
+        <details class="qa">
+          <summary><span data-lang="en">What if my student misses a class?</span><span data-lang="es">¿Qué pasa si mi estudiante falta a una clase?</span></summary>
+          <p><span data-lang="en">With 24 hours’ notice, we reschedule the class within the same month, depending on available times.</span><span data-lang="es">Con aviso de 24 horas, reprogramamos la clase dentro del mismo mes, según los horarios disponibles.</span></p>
+        </details>
+        <details class="qa">
+          <summary><span data-lang="en">Are classes in person or online?</span><span data-lang="es">¿Las clases son en persona o en línea?</span></summary>
+          <p><span data-lang="en">Both. In person in McAllen, or online from anywhere in the Rio Grande Valley and beyond.</span><span data-lang="es">Las dos. En persona en McAllen, o en línea desde cualquier parte del Valle o de más lejos.</span></p>
+        </details>
+        <details class="qa">
+          <summary><span data-lang="en">Where are the in-person classes?</span><span data-lang="es">¿Dónde son las clases presenciales?</span></summary>
+          <p><span data-lang="en">At 711 W Nolana Ave, Suite 103J, in a central, easy-to-reach part of McAllen. We have parking and a waiting room for parents.</span><span data-lang="es">En 711 W Nolana Ave, Suite 103J, en una ubicación céntrica y de fácil acceso en McAllen. Contamos con estacionamiento y sala de espera para los padres.</span></p>
+        </details>
+        <details class="qa">
+          <summary><span data-lang="en">How do we get started?</span><span data-lang="es">¿Cómo empezamos?</span></summary>
+          <p><span data-lang="en">Send us a class request, or call or text (956) 739-8492. We reply within one day, usually by text, and together we choose the days and times. We are open Monday to Friday from 4 to 8 pm and Saturday from 10 am to 1 pm.</span><span data-lang="es">Mándenos una solicitud de clase, o llame o mande mensaje al (956) 739-8492. Respondemos en un día, casi siempre por mensaje, y juntos acordamos los días y el horario. Estamos abiertos de lunes a viernes de 4 a 8 pm y los sábados de 10 am a 1 pm.</span></p>
+        </details>
+      </div>
+    </details>
+    <details class="faq-cat">
+      <summary><h3><span data-lang="en">Exams</span><span data-lang="es">Exámenes</span></h3></summary>
+      <div class="faq-list">
+        <details class="qa">
+          <summary><span data-lang="en">What do the AP Spanish, SAT Math and TSI Math classes include?</span><span data-lang="es">¿Qué incluyen las clases de AP Spanish, SAT Math y TSI Math?</span></summary>
+          <p><span data-lang="en">We work on each section of the exam with guided practice, practice tests and proven strategies. Our students arrive well prepared and confident on exam day.</span><span data-lang="es">Trabajamos cada sección del examen con práctica guiada, exámenes de prueba y estrategias comprobadas. Nuestros alumnos llegan bien preparados y con seguridad el día del examen.</span></p>
+        </details>
+        <details class="qa">
+          <summary><span data-lang="en">What is Credit by Exam for Spanish 1, 2 and 3?</span><span data-lang="es">¿Qué es el crédito por examen de Español 1, 2 y 3?</span></summary>
+          <p><span data-lang="en">It is an exam from UT High School for students in grades 3 to 12. Each level has two exams, A and B. Passing both earns a full year of credit. We prepare students for the exam. Registration and the exam itself are handled through their school or the institution that offers it.</span><span data-lang="es">Es un examen de UT High School, para alumnos de 3.º a 12.º grado. Cada nivel tiene dos exámenes, A y B. Al pasar los dos, el alumno recibe el crédito de un año completo. Nosotros preparamos al alumno para el examen. El registro y el examen se hacen por medio de su escuela o de la institución que lo ofrece.</span></p>
+        </details>
+        <details class="qa">
+          <summary><span data-lang="en">What is CLEP Spanish, and does UTRGV accept it?</span><span data-lang="es">¿Qué es CLEP Spanish y lo acepta UTRGV?</span></summary>
+          <p><span data-lang="en">CLEP is an exam that can give you college credit for what you already know. UTRGV gives credit for passing CLEP scores, so passing CLEP Spanish lets you skip the beginning Spanish courses. This helps most for a Spanish major or minor. UTRGV sets the score it accepts, so check its current catalog or testing center before you sign up. We prepare you for the exam, and every student we have prepared for CLEP or credit by exam has passed.</span><span data-lang="es">CLEP es un examen que puede darle crédito universitario por lo que ya sabe. UTRGV da crédito por calificaciones aprobatorias en CLEP, así que si pasa CLEP Spanish se salta los cursos básicos de español. Ayuda sobre todo si va a estudiar una carrera o especialidad menor en español. UTRGV decide la calificación que acepta, así que revise su catálogo actual o su centro de exámenes antes de inscribirse. Nosotros lo preparamos para el examen, y todos los estudiantes que hemos preparado para CLEP o crédito por examen han aprobado.</span></p>
+        </details>
+      </div>
+    </details>
   </div>
 </section>
 
@@ -828,7 +834,7 @@
   var lively = !reduceMotion.matches;
 
   // things slide up as they come into view
-  var reveals = document.querySelectorAll(".reveal, .tile, .five, .collage li, .qa");
+  var reveals = document.querySelectorAll(".reveal, .tile, .five, .collage li, .faq-cat");
   if(lively && "IntersectionObserver" in window){
     root.classList.add("motion");
     var io = new IntersectionObserver(function(entries){
@@ -1044,6 +1050,17 @@
     list.parentNode.appendChild(actions);
   }
   var loading=document.getElementById("review-loading");
+  // The reviews arrive late and push the page down. If the visitor came by a link to a
+  // section (like #faq) and has not moved yet, bring that section back into view.
+  var moved=false;
+  ["wheel","touchstart","keydown","pointerdown"].forEach(function(ev){ addEventListener(ev, function(){ moved=true; }, { passive:true, once:true }); });
+  function backToLinkedSection(){
+    var to=location.hash.length>1 && document.getElementById(location.hash.slice(1));
+    if(!to || moved) return;
+    requestAnimationFrame(function(){
+      if(lenis){ lenis.resize(); lenis.scrollTo(to, { offset:-24, immediate:true, force:true }); } else to.scrollIntoView();
+    });
+  }
   function noReviews(){ loading.hidden=true; document.getElementById("review-empty").hidden=false; }
   if(!REVIEWS_CSV_URL) noReviews();
   if(REVIEWS_CSV_URL){
@@ -1064,7 +1081,7 @@
                  lang:cell(r,iLang).slice(0,2).toLowerCase(), tr:{ en:cell(r,iEn), es:cell(r,iEs) } };
       }).filter(function(x){ return x.text || x.stars; });   // same order as the sheet's rows; skip blank rows
       if(items.length){ showStats(items); showReviews(items); } else noReviews();
-    }).catch(function(){ loading.hidden=true; document.getElementById("review-error").hidden=false; });
+    }).catch(function(){ loading.hidden=true; document.getElementById("review-error").hidden=false; }).then(backToLinkedSection);
   }
 
   // ================= Request form =================

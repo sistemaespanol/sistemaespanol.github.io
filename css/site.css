@@ -7,8 +7,8 @@
 /* Hallmark · dropped #prices, the Prices panel, its yearly fees and #yr · the teacher does not want prices on the site; the footer year is gone so it never shows a wrong year */
 /* Hallmark · reworded "All levels" and "Math" tiles, Math first · owner asked for math and Spanish to lead · the two coloured words in the h1 are the hero signature and appear once */
 /* Hallmark · dropped the "Results" heading · the result itself is the heading of its panel */
-@import url("./tokens.css?v=20261222c");
-@import url("./base.css?v=20261222c");
+@import url("./tokens.css?v=20261222e");
+@import url("./base.css?v=20261222e");
 
 /* language switch: only the chosen language shows */
 html[lang="en"] [data-lang="es"] { display: none !important; }
@@ -271,16 +271,25 @@ img[data-focus="right"] { object-position: 80% 50%; }
 
 /* questions */
 .p-faq { background: var(--color-butter); }
-.faq-group { margin: var(--space-xl) 0 var(--space-md); font-size: var(--text-2xl); font-weight: 800; line-height: 1.05; letter-spacing: -0.02em; }
-.panel-title + .faq-group { margin-top: 0; }
-.faq-list { display: grid; gap: var(--space-sm); max-width: 820px; }
-.qa { border-radius: var(--radius-card); background: var(--color-card); }
-.qa summary { display: flex; justify-content: space-between; align-items: center; gap: var(--space-md); min-height: 56px; padding: var(--space-md) var(--space-lg); font-weight: 800; font-size: var(--text-lg); cursor: pointer; list-style: none; }
-.qa summary::-webkit-details-marker { display: none; }
-.qa summary::after { content: "+"; flex: 0 0 auto; font-family: var(--font-display); font-size: var(--text-2xl); line-height: 1; transition: transform var(--dur-short) var(--ease-out); }
-.qa[open] summary::after { transform: rotate(45deg); }
-.qa summary:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; border-radius: var(--radius-card); }
-.qa p { padding: 0 var(--space-lg) var(--space-lg); max-width: 65ch; font-size: var(--text-md); }
+/* each group is a dropdown; its questions are rows inside the same card */
+.faq-cat { max-width: 820px; border-radius: var(--radius-card); background: var(--color-card); }
+.faq-cat + .faq-cat { margin-top: var(--space-md); }
+.p-faq summary { display: flex; justify-content: space-between; align-items: center; gap: var(--space-md); cursor: pointer; list-style: none; border-radius: var(--radius-card); }
+.p-faq summary::-webkit-details-marker { display: none; }
+.p-faq summary:focus-visible { outline: 3px solid var(--color-focus); outline-offset: -3px; }
+.faq-cat > summary { min-height: 80px; padding: var(--space-md) var(--space-lg); }
+.faq-cat > summary h3 { font-size: var(--text-2xl); font-weight: 800; line-height: 1.05; letter-spacing: -0.02em; }
+.faq-cat > summary::after { content: ""; flex: 0 0 auto; width: 12px; height: 12px; margin: -6px 4px 0 0; border: solid currentColor; border-width: 0 4px 4px 0; transform: rotate(45deg); transition: transform var(--dur-short) var(--ease-out); }
+.faq-cat[open] > summary::after { transform: translateY(6px) rotate(225deg); }
+.faq-list { display: grid; gap: var(--space-xs); padding: var(--space-xs) var(--space-sm) var(--space-lg); }
+/* one question: plain and roomy when closed, a soft block with its answer when open */
+.qa { border-radius: 20px; transition: background-color var(--dur-short) var(--ease-out); }
+.qa:hover { background: color-mix(in oklch, var(--color-butter) 25%, var(--color-card)); }
+.qa[open] { background: color-mix(in oklch, var(--color-butter) 45%, var(--color-card)); }
+.p-faq .qa summary { min-height: 64px; padding: var(--space-md) var(--space-sm); gap: var(--space-lg); font-weight: 700; font-size: 1.125rem; line-height: 1.45; border-radius: 20px; }
+.qa summary::after { content: "+"; flex: 0 0 auto; display: grid; place-items: center; width: 32px; height: 32px; padding-top: 3px; border-radius: 50%; background: var(--color-butter); font-family: var(--font-display); font-size: var(--text-lg); line-height: 1; }
+.qa[open] summary::after { content: "\2013"; background: var(--color-accent); }
+.qa p { padding: 0 var(--space-xl) var(--space-lg) var(--space-sm); max-width: 62ch; font-size: 1.125rem; line-height: 1.7; }
 .qa p:has(+ .fine) { padding-bottom: var(--space-2xs); }
 
 /* request a class */
@@ -404,8 +413,11 @@ input:user-invalid { border-color: var(--color-error); }
   .t-math p { max-width: 24ch; }
   .hero-h1 { font-size: var(--text-2xl); }
   .also { font-size: var(--text-md); }
-  .qa summary { padding: var(--space-sm) var(--space-md); font-size: var(--text-md); }
-  .qa p { padding: 0 var(--space-md) var(--space-md); }
+  .faq-cat > summary { min-height: 68px; padding: var(--space-md); }
+  .faq-cat > summary h3 { font-size: var(--text-xl); }
+  .faq-list { padding: 0 var(--space-2xs) var(--space-md); }
+  .p-faq .qa summary { gap: var(--space-md); font-size: var(--text-md); }
+  .qa p { padding-right: var(--space-md); font-size: var(--text-md); }
   .credit-card { padding: var(--space-lg) var(--space-md); }
   .results-in { flex-direction: column; align-items: start; gap: var(--space-lg); }
   .results-in > div { align-self: stretch; }
