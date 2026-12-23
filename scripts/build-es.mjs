@@ -140,7 +140,7 @@ page = page.replace(/(<a [^>]*data-setlang="en"[^>]*) href="\.\/"([^>]*?) aria-c
            .replace(/(<a [^>]*data-setlang="es"[^>]*) href="es\/"([^>]*?)>/g, '$1 href="./"$2 aria-current="page">');
 
 // relative paths move up one folder
-page = page.replace(/\b(src|href)="(?!https?:|mailto:|tel:|#|\.\.?\/|data:|\/)([^"]+)"/g, '$1="../$2"');
+page = page.replace(/\b(src|href)="(?!https?:|mailto:|tel:|sms:|#|\.\.?\/|data:|\/)([^"]+)"/g, '$1="../$2"');
 
 // attributes without a Spanish span
 const missing = new Set();
