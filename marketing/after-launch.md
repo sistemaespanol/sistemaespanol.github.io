@@ -59,7 +59,7 @@ The plan is Cloudflare Web Analytics, free. It counts visits without cookie bann
 
 Pick one day a month (for example the first Saturday after class).
 
-- [ ] **Requests:** open the request form responses. Was every request answered within one day?
+- [ ] **Requests:** look at the class requests in WhatsApp. Was every one answered within one day?
 - [ ] **Reviews:** open Google Business Profile and reply to any new review (templates in `marketing/google-business-profile.md`).
 - [ ] **Posting:** did we post 3 or 4 times a week? Plan next month (ideas in `marketing/posting-calendar.md` and `marketing/seasonal-timing.md`).
 - [ ] **Info:** hours, holidays and classes still right on the website, Google, and every listing in `marketing/listings-checklist.md`?

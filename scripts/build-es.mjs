@@ -18,11 +18,11 @@ let en = readFileSync(enPath, "utf8");
 // ---------- Spanish values for the <head> ----------
 const ES = {
   title: "Clases de matemáticas y español en McAllen, TX | Sistema de Español",
-  description: "Clases de matemáticas y español en McAllen, TX y en línea. CLEP Spanish para crédito de UTRGV, crédito por examen de Español 1, AP Spanish, SAT Math y TSI.",
+  description: "Clases de matemáticas y español en McAllen, TX y en línea. AP Spanish, STAAR, SAT y TSI de matemáticas, crédito por examen de español y CLEP Spanish.",
   ogTitle: "Clases de matemáticas y español en McAllen, TX",
   ogDescription: "Clases de matemáticas y español en McAllen y en línea, para niños, jóvenes y adultos. Enseñando desde 1992.",
   ogImageAlt: "Sistema de Español R. Elizondo: clases de matemáticas y español, McAllen TX",
-  ldDescription: "Clases de matemáticas y español en McAllen, TX y en línea, para niños, jóvenes y adultos. También preparación para CLEP Spanish (crédito de UTRGV), crédito por examen de Español 1 (UT High School, de 3.º a 12.º grado), inglés, SAT Math, AP Spanish y TSI.",
+  ldDescription: "Clases de matemáticas y español en McAllen, TX y en línea, para niños, jóvenes y adultos. También preparación para AP Spanish, crédito por examen de Español 1, 2 y 3 (UT High School, de 3.º a 12.º grado), inglés, STAAR de matemáticas, SAT Math, TSI Math y CLEP Spanish.",
 };
 
 // Words in attributes (photo descriptions and labels) that have no Spanish span.
@@ -98,8 +98,8 @@ function removeLang(html, lang) {
 function faqLd(lang) {
   const items = [...en.matchAll(/<details class="qa">([\s\S]*?)<\/details>/g)].map((m) => {
     const q = m[1].match(/<summary>([\s\S]*?)<\/summary>/)[1];
-    const a = m[1].match(/<p>([\s\S]*?)<\/p>/)[1];
-    return { "@type": "Question", name: langPart(q, lang), acceptedAnswer: { "@type": "Answer", text: langPart(a, lang) } };
+    const paras = [...m[1].matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)].map((p) => langPart(p[1], lang)); // small print included
+    return { "@type": "Question", name: langPart(q, lang), acceptedAnswer: { "@type": "Answer", text: paras.join(" ") } };
   });
   return JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", inLanguage: lang, mainEntity: items }, null, 2);
 }

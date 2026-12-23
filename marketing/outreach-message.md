@@ -81,7 +81,7 @@ Subject: AP Spanish prep groups in McAllen
 
 > Hello [name],
 >
-> Sistema de Español R. Elizondo runs small-group prep for AP Spanish Language and Culture and AP Spanish Literature: a set of 4 classes, 4 students at most, in person in McAllen or online. One of our students scored a 5 on the 2025 AP Spanish Language and Culture exam. We also have SAT Math and TSI prep.
+> Sistema de Español R. Elizondo runs small-group prep for AP Spanish Language and Culture and AP Spanish Literature: 4 students at most, in person in McAllen or online. One of our students scored a 5 on the 2025 AP Spanish Language and Culture exam. We also have SAT Math and TSI Math prep.
 >
 > If any of your students want extra practice before the exam, they can find us here: [link]
 >
@@ -95,7 +95,7 @@ Asunto: Grupos de preparación para AP Spanish en McAllen
 
 > Hola, [nombre]:
 >
-> En Sistema de Español R. Elizondo tenemos preparación en grupo pequeño para AP Spanish Language and Culture y AP Spanish Literature: 4 clases, máximo 4 alumnos, en persona en McAllen o en línea. Uno de nuestros estudiantes sacó 5 en el examen de AP Spanish Language and Culture de 2025. También tenemos preparación para SAT Math y TSI.
+> En Sistema de Español R. Elizondo tenemos preparación en grupo pequeño para AP Spanish Language and Culture y AP Spanish Literature: máximo 4 alumnos por grupo, en persona en McAllen o en línea. Uno de nuestros estudiantes sacó 5 en el examen de AP Spanish Language and Culture de 2025. También tenemos preparación para SAT Math y TSI de matemáticas.
 >
 > Si alguno de sus alumnos quiere practicar más antes del examen, aquí nos encuentra: [link]
 >

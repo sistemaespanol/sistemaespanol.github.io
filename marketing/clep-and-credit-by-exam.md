@@ -1,4 +1,4 @@
-# CLEP Spanish and Spanish 1 credit by exam
+# CLEP Spanish and Spanish 1, 2 and 3 credit by exam
 
 What this file is for: how to reach the students who want to test out of Spanish. These two classes have a clear audience and a clear goal, which makes them easier to advertise than general tutoring.
 
@@ -11,7 +11,7 @@ Before you post anything here, check the facts in "Things to confirm" at the bot
 - High school seniors headed to UTRGV in the fall.
 - Students who already speak Spanish at home and want the credit for what they know. In the Valley that is a lot of people.
 
-**Spanish 1 credit by exam (UT High School, grades 3 to 12)**
+**Spanish 1, 2 and 3 credit by exam (UT High School, grades 3 to 12)**
 - Parents of middle schoolers who want high school credit early.
 - High school students who want room in their schedule for band, sports, dual credit or other electives.
 - Homeschool families.
@@ -35,15 +35,15 @@ Before you post anything here, check the facts in "Things to confirm" at the bot
 
 ### Credit by exam, English
 
-> Did you know your child can earn Spanish 1 high school credit by passing one exam? UT High School offers the Spanish 1 credit by exam for grades 3 to 12. Texas high schools require two credits in a language other than English, so getting Spanish 1 out of the way early leaves room for electives and extracurriculars later. My mom, Rosa Elizondo, teaches a course that prepares students for it. More here: https://sistemaespanol.github.io/?utm_source=facebook&utm_medium=group_post&utm_campaign=cbe#credit
+> Did you know your child can earn high school Spanish credit by exam? UT High School offers it for Spanish 1, 2 and 3, grades 3 to 12. Each level has two exams, A and B, and passing both earns a full year of credit. Texas high schools require two credits in a language other than English, so getting Spanish 1 out of the way early leaves room for electives and extracurriculars later. My mom, Rosa Elizondo, teaches a course that prepares students for it. More here: https://sistemaespanol.github.io/?utm_source=facebook&utm_medium=group_post&utm_campaign=cbe#credit
 
 ### Credit by exam, Spanish
 
-> ¿Sabía que su hijo puede ganar el crédito de Español 1 de preparatoria con un solo examen? UT High School ofrece el examen de crédito de Español 1 para estudiantes de 3.º a 12.º grado. En Texas la preparatoria pide dos créditos de un idioma que no sea inglés, así que terminar Español 1 temprano deja espacio para optativas y actividades después. Mi mamá, Rosa Elizondo, da un curso para prepararlos. Más información: https://sistemaespanol.github.io/es/?utm_source=facebook&utm_medium=group_post&utm_campaign=cbe#credit
+> ¿Sabía que su hijo puede ganar crédito de español de preparatoria por examen? UT High School lo ofrece para Español 1, 2 y 3, de 3.º a 12.º grado. Cada nivel tiene dos exámenes, A y B, y al pasar los dos recibe el crédito de un año completo. En Texas la preparatoria pide dos créditos de un idioma que no sea inglés, así que terminar Español 1 temprano deja espacio para optativas y actividades después. Mi mamá, Rosa Elizondo, da un curso para prepararlos. Más información: https://sistemaespanol.github.io/es/?utm_source=facebook&utm_medium=group_post&utm_campaign=cbe#credit
 
 ### Short add-on for the school counselor message
 
-> We also prepare students for the UT High School Spanish 1 credit by exam (grades 3 to 12) and for CLEP Spanish for students going to UTRGV. If you have families asking about either one, we would be glad to help.
+> We also prepare students for the UT High School credit by exam for Spanish 1, 2 and 3 (grades 3 to 12) and for CLEP Spanish for students going to UTRGV. If you have families asking about either one, we would be glad to help.
 
 ## When to post
 

@@ -20,7 +20,7 @@ What this file is for: the exact words for the printed flyer and the business-ca
 >
 > In person or online. Kids, teens and adults.
 >
-> *Also: CLEP Spanish · credit by exam · English · SAT Math · AP Spanish · TSI prep*
+> *Also: AP Spanish · credit by exam · English · SAT Math · TSI Math · CLEP Spanish*
 >
 > Teaching since 1992
 >
@@ -42,7 +42,7 @@ Sizes, roughly: headline huge, subline medium, the "Also" line small, address bl
 >
 > En persona o en línea. Para niños, jóvenes y adultos.
 >
-> *También: CLEP Spanish · crédito por examen · inglés · SAT Math · AP Spanish · TSI*
+> *También: AP Spanish · crédito por examen · inglés · SAT Math · TSI Math · CLEP Spanish*
 >
 > Enseñando desde 1992
 >

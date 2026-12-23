@@ -55,7 +55,7 @@ Write these down when the test ends:
 | Money spent | Facebook/Instagram ad results | |
 | Link clicks | Ad results | |
 | Visits with `boost_test_1` | Website analytics (if it shows tags) | |
-| Class requests that came during the test | The request form responses | |
+| Class requests that came during the test | Class requests in WhatsApp | |
 | Of those, how many said they saw the ad | Ask when you reply: "How did you hear about us?" | |
 | Messages or comments from the ad | Instagram/Facebook inbox | |
 | Families that actually started class | Your own notes | |

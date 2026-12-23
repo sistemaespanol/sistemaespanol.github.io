@@ -117,7 +117,7 @@ Use 3 to 6 per post, mixing a local one with a topic one. Honest tags only, noth
 **Wednesday: SAT Math tip**
 - Film: screen or whiteboard. Tip: the digital SAT has a built-in graphing calculator (Desmos). Practice with it before test day so you're not learning it during the test.
 - On screen: "SAT Math: practice with the calculator you'll get"
-- Caption: SAT Math prep: a set of 4 small-group classes. / Preparación para SAT Math: 4 clases en grupo pequeño.
+- Caption: SAT Math prep, in small groups or one on one. / Preparación para SAT Math, en grupos pequeños o uno a uno.
 
 **Friday: AP result (no name)**
 - Film: a simple card on the whiteboard that says "5". No student, no name.
@@ -127,7 +127,7 @@ Use 3 to 6 per post, mixing a local one with a topic one. Honest tags only, noth
 **Saturday: How to sign up**
 - Film: a phone screen recording of opening the website and scrolling to the request form (use the real site, fill in nothing).
 - On screen: "Request a class in 1 minute"
-- Caption: Fill out the form and we reply within one day. / Llene la solicitud y le respondemos en un día. Link in bio / Link en el perfil.
+- Caption: Fill out the form, send it on WhatsApp, and we reply within one day. / Llene la solicitud, mándela por WhatsApp y le respondemos en un día. Link in bio / Link en el perfil.
 
 ## After week 4
 

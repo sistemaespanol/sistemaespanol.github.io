@@ -4,9 +4,9 @@ What this file is for: the three times of year to push harder, and what to post 
 
 Exam dates change every year. Before each push, check the real dates on the College Board site (AP and SAT) and ask the local colleges about TSI testing. Don't put a date in a post unless you checked it.
 
-For CLEP Spanish and Spanish 1 credit by exam, see the timing in `clep-and-credit-by-exam.md`.
+For CLEP Spanish and Spanish credit by exam, see the timing in `clep-and-credit-by-exam.md`.
 
-## January and February: AP Spanish, SAT Math and TSI prep
+## January and February: AP Spanish, SAT Math and TSI Math prep
 
 Why now: AP exams are in May, and spring is when many juniors and seniors take the SAT and the TSI. Families start thinking about it after the holidays.
 
@@ -15,7 +15,7 @@ What to post (TikTok and Instagram, on top of the usual math and Spanish posts):
 - [ ] One AP Spanish tip a week (email reply, essay, conversation, cultural comparison).
 - [ ] One SAT Math or TSI tip a week.
 - [ ] The 2025 AP result post (no student name): "One of our students scored a 5 on the 2025 AP Spanish Language and Culture exam."
-- [ ] A post saying the prep groups are forming: set of 4 classes, 4 students at most, in person or online.
+- [ ] A post saying the prep groups are forming: 4 students at most, in person or online.
 
 What to send:
 

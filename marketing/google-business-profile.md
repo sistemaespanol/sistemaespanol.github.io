@@ -81,11 +81,11 @@ Google gives one description box (750 characters max). No links, no prices, no p
 
 **English** (under 750 characters):
 
-> Sistema de Español R. Elizondo is a tutoring center in McAllen, Texas, for math and Spanish. Rosa I. Elizondo has taught here since 1992. She has a bachelor's in education and a master's in psychopedagogy, and she teaches in English and Spanish. Math goes from grades 1 to 6 up through geometry, precalculus and more, in either language. Spanish classes are for every level. We also tutor English and help students get ready for SAT Math, AP Spanish and the TSI. Come to class at our place on Nolana or join online. Students are kids, teens and adults, in groups of 4 at most or one on one. We also prepare students for CLEP Spanish (UTRGV credit) and the Spanish 1 credit by exam. Send a request through our website and we reply within one day.
+> Sistema de Español R. Elizondo is a tutoring center in McAllen, Texas, for math and Spanish. Rosa I. Elizondo has taught here since 1992. She has a bachelor's in education and a master's in psychopedagogy, and she teaches in English and Spanish. Math covers every level, including STAAR Math prep, geometry and precalculus, in either language. Spanish classes are for every level. We also tutor English and help students get ready for SAT Math, AP Spanish and TSI Math. Come to class at our place on Nolana or join online. Students are kids, teens and adults, in groups of 4 at most or one on one. We also prepare students for CLEP Spanish (UTRGV credit) and credit by exam for Spanish 1, 2 and 3. Send a request through our website and we reply within one day.
 
 **Español** (menos de 750 caracteres):
 
-> Sistema de Español R. Elizondo es un centro de tutorías en McAllen, Texas, de matemáticas y español. Rosa I. Elizondo enseña aquí desde 1992. Es Licenciada en Educación, tiene Maestría en Psicopedagogía y da clases en inglés y en español. En matemáticas vemos de 1.º a 6.º grado y también geometría, precálculo y más, en el idioma que prefiera su hijo. Las clases de español son para todos los niveles. También damos inglés y preparación para SAT Math, AP Spanish y el TSI. Las clases son aquí en la Nolana o en línea, para niños, jóvenes y adultos, en grupos de máximo 4 o individuales. También preparamos para CLEP Spanish (crédito de UTRGV) y el crédito por examen de Español 1. Mándenos su solicitud por la página web y le respondemos en un día.
+> Sistema de Español R. Elizondo es un centro de tutorías en McAllen, Texas, de matemáticas y español. Rosa I. Elizondo enseña aquí desde 1992. Es Licenciada en Educación, tiene Maestría en Psicopedagogía y da clases en inglés y en español. En matemáticas vemos todos los niveles, con preparación para el STAAR, geometría y precálculo, en el idioma que prefiera su hijo. Las clases de español son para todos los niveles. También damos inglés y preparación para SAT Math, AP Spanish y TSI de matemáticas. Las clases son aquí en la Nolana o en línea, para niños, jóvenes y adultos, en grupos de máximo 4 o individuales. También preparamos para CLEP Spanish (crédito de UTRGV) y el crédito por examen de Español 1, 2 y 3. Mándenos su solicitud por la página web y le respondemos en un día.
 
 ## 8. Services
 
@@ -93,19 +93,19 @@ In the **Services** section, add these in this order. Leave every price box empt
 
 | Service | Short description (optional) |
 |---|---|
-| Math tutoring, grades 1 to 6 | In English or Spanish. Small group or one on one. |
+| Math tutoring, every level | In English or Spanish. STAAR Math prep from grade 3 through Algebra I. Small group or one on one. |
 | Geometry, precalculus and higher math | In English or Spanish. |
 | Spanish classes, all levels | For kids, teens and adults. |
 | CLEP Spanish prep | Test out of beginning Spanish at UTRGV and get the college credit. |
-| Spanish 1 credit by exam prep | UT High School credit by exam, grades 3 to 12. |
+| Spanish 1, 2 and 3 credit by exam prep | UT High School credit by exam, grades 3 to 12. |
 | English tutoring | |
-| SAT Math prep | Set of 4 small-group classes. |
-| AP Spanish Language and Culture prep | Set of 4 small-group classes. |
-| AP Spanish Literature prep | Set of 4 small-group classes. |
-| TSI prep | Set of 4 small-group classes. |
+| SAT Math prep | Small groups or one on one. |
+| AP Spanish Language and Culture prep | Small groups or one on one. |
+| AP Spanish Literature prep | Small groups or one on one. |
+| TSI Math prep | Small groups or one on one. |
 | Online tutoring | Same classes, from home. |
 
-If a family asks the cost, the answer is that they can ask us. Prices aren't posted anywhere.
+If a family asks the cost, the answer is that they can ask us. The only price posted is the starting price in the website questions (from $110 a month, plus annual enrollment and materials).
 
 ## 9. Photos
 
@@ -128,38 +128,38 @@ Google has been changing this section and it may not show up for you. If you see
 - **Q:** Do you teach math in Spanish?
   **A:** Yes. Math classes are taught in English or Spanish, whichever helps your child more.
 - **Q:** What ages do you teach?
-  **A:** Kids, teens and adults. Math covers grades 1 to 6 plus geometry, precalculus and more. Spanish is for all levels.
+  **A:** Kids, teens and adults. Math covers every level, from first grade to geometry, precalculus and more. Spanish is for all levels.
 - **Q:** Do you have online classes?
   **A:** Yes. Students can come to our place on Nolana or take the class online.
 - **Q:** How big are the groups?
   **A:** 4 students at most. We also have one-on-one classes.
 - **Q:** How often are classes?
   **A:** Monthly classes are one hour a week, same day and time each week. We set the day and time with each family.
-- **Q:** How does AP Spanish, SAT Math or TSI prep work?
-  **A:** Each one is a set of 4 small-group classes.
+- **Q:** How does AP Spanish, SAT Math or TSI Math prep work?
+  **A:** We work on each section of the exam with guided practice and practice tests, in small groups or one on one.
 - **Q:** How much does it cost?
   **A:** It depends on the class. Send us a request on our website or text us and we'll give you the details.
 - **Q:** How do I sign up?
-  **A:** Fill out the request form on our website. We reply within one day.
+  **A:** Fill out the request on our website and it opens in WhatsApp, or text us. We reply within one day.
 
 **Español**
 
 - **P:** ¿Dan matemáticas en español?
   **R:** Sí. Las clases de matemáticas son en inglés o en español, en el idioma que le ayude más a su hijo.
 - **P:** ¿Para qué edades son las clases?
-  **R:** Para niños, jóvenes y adultos. En matemáticas vemos de 1.º a 6.º grado, más geometría, precálculo y otros temas. El español es para todos los niveles.
+  **R:** Para niños, jóvenes y adultos. En matemáticas vemos todos los niveles, desde primer grado hasta geometría, precálculo y más. El español es para todos los niveles.
 - **P:** ¿Tienen clases en línea?
   **R:** Sí. Puede venir a nuestro salón en la Nolana o tomar la clase en línea.
 - **P:** ¿De cuántos alumnos son los grupos?
   **R:** De 4 alumnos como máximo. También hay clases individuales.
 - **P:** ¿Cada cuánto son las clases?
   **R:** Las clases mensuales son de una hora a la semana, el mismo día y a la misma hora. El horario lo acordamos con cada familia.
-- **P:** ¿Cómo funciona la preparación para AP Spanish, SAT Math o TSI?
-  **R:** Son 4 clases en grupo pequeño.
+- **P:** ¿Cómo funciona la preparación para AP Spanish, SAT Math o TSI Math?
+  **R:** Trabajamos cada sección del examen con práctica guiada y exámenes de prueba, en grupos pequeños o uno a uno.
 - **P:** ¿Cuánto cuesta?
   **R:** Depende de la clase. Mándenos una solicitud en la página web o un mensaje de texto y con gusto le damos la información.
 - **P:** ¿Cómo inscribo a mi hijo?
-  **R:** Llene la solicitud en nuestra página web. Le respondemos en un día.
+  **R:** Llene la solicitud en nuestra página web y se abre en WhatsApp, o mándenos un mensaje. Le respondemos en un día.
 
 ## 11. Asking families for reviews
 

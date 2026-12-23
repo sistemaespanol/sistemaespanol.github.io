@@ -71,11 +71,11 @@ For CLEP Spanish and credit-by-exam posts, see `clep-and-credit-by-exam.md`.
 
 **English**
 
-> Juniors and seniors: AP Spanish, SAT Math and TSI prep groups are starting. Each one is a set of 4 small-group classes, in person in McAllen or online. One of our students scored a 5 on the 2025 AP Spanish Language and Culture exam. Ask about the next group here: [link]
+> Juniors and seniors: AP Spanish, SAT Math and TSI Math prep groups are starting. Small groups or one on one, in person in McAllen or online. One of our students scored a 5 on the 2025 AP Spanish Language and Culture exam. Ask about the next group here: [link]
 
 **Español**
 
-> Para los de junior y senior: ya empiezan los grupos de preparación para AP Spanish, SAT Math y TSI. Cada uno es de 4 clases en grupo pequeño, en persona en McAllen o en línea. Uno de nuestros estudiantes sacó 5 en el examen de AP Spanish Language and Culture de 2025. Pregunte por el siguiente grupo aquí: [link]
+> Para los de junior y senior: ya empiezan los grupos de preparación para AP Spanish, SAT Math y TSI de matemáticas. En grupos pequeños o uno a uno, en persona en McAllen o en línea. Uno de nuestros estudiantes sacó 5 en el examen de AP Spanish Language and Culture de 2025. Pregunte por el siguiente grupo aquí: [link]
 
 Never add the student's name to this line.
 
