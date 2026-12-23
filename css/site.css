@@ -7,8 +7,8 @@
 /* Hallmark · dropped #prices, the Prices panel, its yearly fees and #yr · the teacher does not want prices on the site; the footer year is gone so it never shows a wrong year */
 /* Hallmark · reworded "All levels" and "Math" tiles, Math first · owner asked for math and Spanish to lead · the two coloured words in the h1 are the hero signature and appear once */
 /* Hallmark · dropped the "Results" heading · the result itself is the heading of its panel */
-@import url("./tokens.css?v=20261222b");
-@import url("./base.css?v=20261222b");
+@import url("./tokens.css?v=20261222c");
+@import url("./base.css?v=20261222c");
 
 /* language switch: only the chosen language shows */
 html[lang="en"] [data-lang="es"] { display: none !important; }
@@ -48,7 +48,9 @@ html[lang="es"] [data-lang="en"] { display: none !important; }
 .menu-btn[aria-expanded="true"] { background: var(--color-paper); color: var(--color-ink); }
 .menu-btn[aria-expanded="true"] .bars::before, .menu-btn[aria-expanded="true"] .bars::after { background: var(--color-ink); }
 /* WhatsApp: bottom corner on computers, inside the bottom bar on phones */
-.wa { position: fixed; right: var(--space-lg); bottom: var(--space-lg); display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 56px; padding: 0 var(--space-lg) 0 var(--space-md); border-radius: var(--radius-pill); background: var(--color-forest); color: var(--color-on-ink); font-weight: 800; font-size: var(--text-md); text-decoration: none; box-shadow: 0 0 0 3px var(--color-paper); transition: transform var(--dur-micro) var(--ease-out); }
+.wa { position: fixed; right: var(--space-lg); bottom: var(--space-lg); display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--color-forest); color: var(--color-on-ink); font-weight: 800; font-size: var(--text-md); text-decoration: none; box-shadow: 0 0 0 3px var(--color-paper); transition: transform var(--dur-micro) var(--ease-out); }
+.wa-word { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+body.typing .wa { visibility: hidden; }
 .wa svg { width: 28px; height: 28px; flex: 0 0 auto; }
 .wa svg path { fill: currentColor; }
 .wa svg circle { fill: var(--color-forest); }
@@ -422,8 +424,7 @@ input:user-invalid { border-color: var(--color-error); }
   .dock { top: auto; bottom: var(--space-sm); left: var(--space-sm); right: var(--space-sm); }
   .book { flex: 1; justify-content: center; min-height: 56px; font-size: var(--text-lg); }
   .menu-btn { width: 56px; height: 56px; flex: 0 0 auto; }
-  .wa { position: static; width: 56px; padding: 0; justify-content: center; flex: 0 0 auto; }
-  .wa-word { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .wa { position: static; flex: 0 0 auto; }
   .slides { height: 66svh; border-radius: 0 0 40px 40px; }
   .slide-ctl { right: var(--space-sm); bottom: var(--space-sm); }
   .slide-ctl .dot { display: none; }
